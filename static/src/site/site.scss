@@ -1,0 +1,263 @@
+// Brand layer for the parts of the site Odoo renders itself: header,
+// buttons, shop, product page, cart and checkout. Arahoosh pages keep their
+// own styles in pages/pages.scss (scoped to .o_arh_root).
+//
+// Written with logical/neutral properties so Odoo's automatic RTL mirroring
+// can run on this file.
+
+$arh-red: #E8352B;
+$arh-blue: #2D6CC0;
+$arh-blue-dark: #1C4C8E;
+$arh-yellow: #FFC81F;
+$arh-yellow-dark: #B88A00;
+$arh-ink: #141B2B;
+$arh-muted: #5A6378;
+$arh-paper: #F4F6FB;
+$arh-line: #E1E5EF;
+
+// One font across Odoo pages too (header, shop, cart, checkout, portal).
+#wrapwrap {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+}
+
+// ---------------------------------------------------------------- buttons
+// Keyboard-key buttons, same as .o_arh_key on our pages.
+#wrapwrap {
+    .btn-primary,
+    .btn-secondary {
+        border: 0;
+        border-radius: 14px;
+        font-weight: 800;
+        transition: transform .15s, box-shadow .15s;
+        &:hover,
+        &:focus-visible {
+            transform: translateY(3px);
+        }
+        &:active {
+            transform: translateY(5px);
+        }
+    }
+    .btn-primary {
+        background-color: $arh-blue;
+        color: #fff;
+        box-shadow: 0 5px 0 $arh-blue-dark;
+        &:hover,
+        &:focus-visible,
+        &:active {
+            background-color: $arh-blue;
+            color: #fff;
+            box-shadow: 0 2px 0 $arh-blue-dark;
+        }
+    }
+    .btn-secondary {
+        background-color: $arh-yellow;
+        color: $arh-ink;
+        box-shadow: 0 5px 0 $arh-yellow-dark;
+        &:hover,
+        &:focus-visible,
+        &:active {
+            background-color: $arh-yellow;
+            color: $arh-ink;
+            box-shadow: 0 2px 0 $arh-yellow-dark;
+        }
+    }
+    .btn-outline-primary {
+        border: 2px solid $arh-ink;
+        border-radius: 14px;
+        color: $arh-ink;
+        font-weight: 800;
+        &:hover {
+            background-color: $arh-ink;
+            color: #fff;
+        }
+    }
+    .text-primary {
+        color: $arh-blue !important;
+    }
+    .bg-primary {
+        background-color: $arh-blue !important;
+    }
+    .badge.text-bg-primary,
+    .badge.bg-primary {
+        background-color: $arh-blue !important;
+    }
+}
+
+// ----------------------------------------------------------------- header
+#wrapwrap > header {
+    background: #fff;
+    border-bottom: 3px solid $arh-ink;
+    box-shadow: 0 4px 0 $arh-yellow;
+    .navbar {
+        background: #fff !important;
+    }
+    .nav-link,
+    .navbar-nav .nav-link {
+        color: $arh-ink !important;
+        font-weight: 700;
+        border-radius: 10px;
+        transition: background-color .15s, color .15s;
+        &:hover,
+        &:focus-visible {
+            color: $arh-blue !important;
+            background: $arh-paper;
+        }
+        &.active {
+            color: $arh-blue !important;
+            box-shadow: inset 0 -3px 0 $arh-yellow;
+        }
+    }
+    .dropdown-menu {
+        border: 2px solid $arh-ink;
+        border-radius: 14px;
+        box-shadow: 0 5px 0 $arh-ink;
+    }
+    .o_arh_hdr_btn {
+        padding: 9px 18px;
+        font-size: 15px;
+        white-space: nowrap;
+    }
+    .o_arh_hdr_btn + .o_arh_hdr_btn {
+        margin-inline-start: 8px;
+    }
+    // The cart counter
+    .my_cart_quantity,
+    .o_wsale_my_cart .badge {
+        background-color: $arh-red !important;
+        color: #fff;
+    }
+}
+@media (max-width: 575.98px) {
+    #wrapwrap > header .o_arh_hdr_btn-shop {
+        display: none;
+    }
+}
+
+// ------------------------------------------------------------------- shop
+.o_arh_shop_hero .o_arh_phero {
+    padding-bottom: 40px;
+}
+#wrap.o_arh_shop {
+    background: $arh-paper;
+    padding-bottom: 72px;
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 {
+        color: $arh-ink;
+        font-weight: 900;
+    }
+    // product cards on /shop
+    .oe_product_cart,
+    .o_wsale_product_grid_wrapper .card {
+        background: #fff;
+        border: 2px solid $arh-line;
+        border-radius: 20px;
+        overflow: hidden;
+        transition: transform .15s, border-color .15s, box-shadow .15s;
+        &:hover {
+            transform: translateY(-4px);
+            border-color: $arh-ink;
+            box-shadow: 0 6px 0 $arh-ink;
+        }
+        .o_wsale_product_information,
+        .card-body {
+            padding: 18px;
+        }
+        .o_wsale_products_item_title a,
+        h6 a {
+            color: $arh-ink !important;
+            font-weight: 800;
+            font-size: 17px;
+        }
+        .product_price,
+        .oe_currency_value {
+            color: $arh-blue;
+            font-weight: 900;
+        }
+    }
+    // category / filter sidebar and chips
+    .o_wsale_filmstip_wrapper .btn,
+    #products_grid_before .nav-link,
+    .o_wsale_products_searchbar_form .form-control {
+        border-radius: 12px;
+    }
+    #products_grid_before .nav-link.active,
+    .o_wsale_filmstip_wrapper .btn.active,
+    .o_wsale_filmstip_wrapper input:checked + label {
+        background: $arh-ink;
+        color: #fff;
+    }
+    .form-control,
+    .form-select {
+        border: 2px solid $arh-line;
+        border-radius: 12px;
+        &:focus {
+            border-color: $arh-blue;
+            box-shadow: 0 0 0 3px rgba($arh-blue, .2);
+        }
+    }
+    .pagination .page-link {
+        border-radius: 10px;
+        color: $arh-ink;
+    }
+    .pagination .active .page-link {
+        background: $arh-ink;
+        border-color: $arh-ink;
+        color: #fff;
+    }
+
+    // product page
+    #product_detail,
+    #product_details {
+        h1 {
+            font-size: 34px;
+            line-height: 1.4;
+        }
+        .product_price .oe_price,
+        .oe_price .oe_currency_value {
+            color: $arh-blue;
+            font-weight: 900;
+            font-size: 28px;
+        }
+        #add_to_cart,
+        .a-submit,
+        .o_we_buy_now {
+            padding: 14px 28px;
+            font-size: 17px;
+            border-radius: 16px;
+        }
+        .css_quantity {
+            border: 2px solid $arh-line;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+    }
+    #product_detail .o_wsale_product_images,
+    #product_detail .carousel-inner {
+        border-radius: 20px;
+        overflow: hidden;
+        background: #fff;
+        border: 2px solid $arh-line;
+    }
+}
+.o_arh_course_extra .o_arh_sec {
+    padding-top: 24px;
+}
+
+// --------------------------------------------- cart / checkout / payment
+.oe_website_sale,
+.o_website_sale_checkout {
+    .card,
+    .o_payment_option_card,
+    .o_wsale_address_fill {
+        border-radius: 16px;
+        border-color: $arh-line;
+    }
+    .o_wizard .o_wizard_step_active,
+    .progressbar .active {
+        color: $arh-blue;
+        font-weight: 800;
+    }
+}

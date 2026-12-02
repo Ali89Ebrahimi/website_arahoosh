@@ -1,0 +1,113 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* website_arahoosh
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: fa\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Adult"
+msgstr "بزرگسال"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Any time"
+msgstr "هر وقت"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Audience: %s"
+msgstr "مخاطب: %s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Best time to call: %s"
+msgstr "زمان مناسب تماس: %s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Class type: %s"
+msgstr "نوع کلاس: %s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Evening"
+msgstr "عصر"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "In person"
+msgstr "حضوری"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Message: %s"
+msgstr "پیام: %s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Morning"
+msgstr "صبح"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "No preference"
+msgstr "فرقی نمی‌کند"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Noon"
+msgstr "ظهر"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Online"
+msgstr "آنلاین"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Parent, for their child"
+msgstr "والدین، برای فرزند"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+msgid "Teenager"
+msgstr "نوجوان"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Website: %(name)s"
+msgstr "وب‌سایت: %(name)s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/crm_lead.py:0
+#, python-format
+msgid "Courses: %s"
+msgstr "دوره‌ها: %s"
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/product_template.py:0
+#, python-format
+msgid "Course anchor may only contain lowercase latin letters, digits and dashes."
+msgstr "شناسه دوره فقط می‌تواند شامل حروف کوچک لاتین، عدد و خط تیره باشد."
+
+#. module: website_arahoosh
+#: code:addons/website_arahoosh/models/product_template.py:0
+#, python-format
+msgid "Another product already uses the course anchor %s."
+msgstr "محصول دیگری از شناسه دوره %s استفاده می‌کند."

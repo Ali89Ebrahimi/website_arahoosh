@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_arahoosh" model="ir.ui.view">
+        <field name="name">product.template.form.arahoosh.course</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Course (website)" name="arahoosh_course">
+                    <div class="text-muted mb-3">
+                        Put the product in the eCommerce category <b>دوره‌های آموزشی</b> and publish it:
+                        it then shows on /shop, /courses, the homepage and the contact form.
+                    </div>
+                    <group>
+                        <group string="Card">
+                            <field name="arh_is_course"/>
+                            <field name="arh_course_slug" placeholder="e.g. python"/>
+                            <field name="arh_course_badge" placeholder="e.g. py"/>
+                            <field name="arh_course_color"/>
+                            <field name="arh_course_is_new"/>
+                        </group>
+                        <group string="Facts">
+                            <field name="arh_course_age"/>
+                            <field name="arh_course_duration"/>
+                            <field name="arh_course_level"/>
+                            <field name="arh_course_mode"/>
+                        </group>
+                    </group>
+                    <group string="Texts">
+                        <field name="arh_course_subtitle"/>
+                        <field name="arh_course_intro"/>
+                        <field name="arh_course_syllabus" placeholder="One topic per line"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

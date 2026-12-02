@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="crm_tag_who_parent" model="crm.tag">
+        <field name="name">مخاطب: والدین</field>
+        <field name="color" eval="1"/>
+    </record>
+    <record id="crm_tag_who_teen" model="crm.tag">
+        <field name="name">مخاطب: نوجوان</field>
+        <field name="color" eval="4"/>
+    </record>
+    <record id="crm_tag_who_adult" model="crm.tag">
+        <field name="name">مخاطب: بزرگسال</field>
+        <field name="color" eval="2"/>
+    </record>
+    <record id="crm_tag_course_icdl" model="crm.tag">
+        <field name="name">دوره: مهارت‌های هفتگانه ICDL</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_python" model="crm.tag">
+        <field name="name">دوره: برنامه‌نویسی پایتون</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_web" model="crm.tag">
+        <field name="name">دوره: طراحی وب</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_excel" model="crm.tag">
+        <field name="name">دوره: اکسل پیشرفته</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_graphic" model="crm.tag">
+        <field name="name">دوره: گرافیک و فتوشاپ</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_network" model="crm.tag">
+        <field name="name">دوره: سخت‌افزار و شبکه</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_kids" model="crm.tag">
+        <field name="name">دوره: کامپیوتر و اسکرچ برای کودکان</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_course_ai" model="crm.tag">
+        <field name="name">دوره: هوش مصنوعی کاربردی</field>
+        <field name="color" eval="3"/>
+    </record>
+    <record id="crm_tag_mode_onsite" model="crm.tag">
+        <field name="name">کلاس حضوری</field>
+        <field name="color" eval="10"/>
+    </record>
+    <record id="crm_tag_mode_online" model="crm.tag">
+        <field name="name">کلاس آنلاین</field>
+        <field name="color" eval="10"/>
+    </record>
+    <record id="utm_source_website_arahoosh" model="utm.source">
+        <field name="name">Arahoosh website form</field>
+    </record>
+</odoo>

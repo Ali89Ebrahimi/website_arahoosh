@@ -1,0 +1,20 @@
+// Fonts ship with the addon (SIL Open Font License 1.1, see OFL.txt):
+// no request leaves the visitor's browser for a third-party font host.
+@font-face {
+    font-family: "Vazirmatn";
+    src: local("Vazirmatn"),
+        url("/website_arahoosh/static/src/fonts/vazirmatn_variable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: local("JetBrains Mono"),
+        url("/website_arahoosh/static/src/fonts/jetbrains_mono_latin_variable.woff2") format("woff2");
+    font-weight: 100 800;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0020-007E, U+2190, U+2192, U+2713;
+}

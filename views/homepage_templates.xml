@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="homepage" inherit_id="website.homepage" name="Home (Arahoosh)">
+        <xpath expr="//div[@id='wrap']" position="replace">
+        <t t-set="no_footer" t-value="True"/>
+        <div id="wrap" class="oe_structure o_arh_root">
+            <div class="o_arh_topbar" aria-hidden="true"><div class="o_arh_topbar-in"><span>ثبت‌نام ترم پاییز ۱۴۰۵ آغاز شد</span><span>جلسه مشاوره و تعیین سطح رایگان</span><span>کلاس‌های کودکان ۸ تا ۱۲ سال</span><span>مدرک رسمی فنی و حرفه‌ای</span><span>دوره جدید: هوش مصنوعی کاربردی</span><span>کلاس حضوری و آنلاین</span><span>ثبت‌نام ترم پاییز ۱۴۰۵ آغاز شد</span><span>جلسه مشاوره و تعیین سطح رایگان</span><span>کلاس‌های کودکان ۸ تا ۱۲ سال</span><span>مدرک رسمی فنی و حرفه‌ای</span><span>دوره جدید: هوش مصنوعی کاربردی</span><span>کلاس حضوری و آنلاین</span><span>ثبت‌نام ترم پاییز ۱۴۰۵ آغاز شد</span><span>جلسه مشاوره و تعیین سطح رایگان</span><span>کلاس‌های کودکان ۸ تا ۱۲ سال</span><span>مدرک رسمی فنی و حرفه‌ای</span><span>دوره جدید: هوش مصنوعی کاربردی</span><span>کلاس حضوری و آنلاین</span><span>ثبت‌نام ترم پاییز ۱۴۰۵ آغاز شد</span><span>جلسه مشاوره و تعیین سطح رایگان</span><span>کلاس‌های کودکان ۸ تا ۱۲ سال</span><span>مدرک رسمی فنی و حرفه‌ای</span><span>دوره جدید: هوش مصنوعی کاربردی</span><span>کلاس حضوری و آنلاین</span></div></div>
+
+            <section class="o_arh_hero o_arh_sec-grid"><div class="o_arh_wrap">
+<div>
+<span class="o_arh_eyebrow"><i/>آموزشگاه آزاد فنی و حرفه‌ای کامپیوتر در درچه اصفهان</span>
+<h1>از اولین کلیک<br/>تا <span class="o_arh_hl">اولین شغل</span><em>.</em></h1>
+<div class="o_arh_who-row"><span class="o_arh_who-label">من</span><div class="o_arh_who" role="group" aria-label="انتخاب مخاطب"><button type="button" class="o_arh_who_btn" data-who="parent" aria-pressed="true" data-lead="فرزندتان به‌جای فقط بازی، با کامپیوتر چیزی می‌سازد. کلاس‌های کم‌جمعیت، گزارش پیشرفت ماهانه و مدرک رسمی فنی و حرفه‌ای." data-cta="رزرو مشاوره برای فرزندم" data-href="/contact?who=parent">پدر یا مادرم</button><button type="button" class="o_arh_who_btn" data-who="teen" aria-pressed="false" data-lead="اولین بازی‌ات را با پایتون بساز، سایت خودت را بالا بیاور و نمونه‌کاری داشته باش که بشود نشانش داد. از جلسه اول." data-cta="تعیین سطح رایگان" data-href="/contact?who=teen">نوجوانم</button></div></div>
+<p class="o_arh_hero-lead">فرزندتان به‌جای فقط بازی، با کامپیوتر چیزی می‌سازد. کلاس‌های کم‌جمعیت، گزارش پیشرفت ماهانه و مدرک رسمی فنی و حرفه‌ای.</p>
+<div class="o_arh_hero-cta"><a class="o_arh_key o_arh_key-blue o_arh_key-lg o_arh_hero-main" href="/contact?who=parent">رزرو مشاوره برای فرزندم</a><a class="o_arh_key o_arh_key-light o_arh_key-lg" href="#courses">مشاهده دوره‌ها</a></div>
+<div class="o_arh_trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>مجوز رسمی فنی و حرفه‌ای</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M17 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.3"/></svg>حداکثر ۸ نفر در کلاس نوجوانان</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>حضوری و آنلاین</span></div>
+</div>
+<div class="o_arh_term" aria-hidden="true">
+<span class="o_arh_chip o_arh_c1">Ctrl + S</span><span class="o_arh_chip o_arh_c2">&lt;/&gt;</span><span class="o_arh_chip o_arh_c3">py</span>
+<div class="o_arh_term-bar"><i/><i/><i/><small>arahoosh.py</small></div>
+<div class="o_arh_term-body">
+<div class="o_arh_ln"><span class="o_arh_p">$</span> python <span class="o_arh_k">arahoosh.py</span></div>
+<div class="o_arh_ln"><span class="o_arh_p">&gt;&gt;&gt;</span> name = <span class="o_arh_s">"<span class="o_arh_fa">سارا</span>"</span></div>
+<div class="o_arh_ln"><span class="o_arh_p">&gt;&gt;&gt;</span> <span class="o_arh_k">print</span>(<span class="o_arh_s">"<span class="o_arh_fa">سلام</span> "</span> + name)</div>
+<div class="o_arh_ln"><span class="o_arh_fa">سلام سارا</span></div>
+<div class="o_arh_ln"><span class="o_arh_c"># <span class="o_arh_fa">جلسه ۱ از ۳۰</span></span></div>
+<div class="o_arh_ln"><span class="o_arh_ok">✓</span> <span class="o_arh_fa o_arh_ok">اولین برنامه‌ات اجرا شد!</span> <span class="o_arh_cur"/></div>
+</div></div>
+</div></section>
+
+
+            <section class="o_arh_why" id="why"><div class="o_arh_wrap"><ul>
+<li><i style="background:#FFC81F"/><div><b>مدرک فنی و حرفه‌ای</b><span>رسمی، قابل استعلام و قابل ترجمه</span></div></li>
+<li><i style="background:#2D6CC0"/><div><b>کلاس‌های کم‌جمعیت</b><span>هر سؤالی داری، وقت جوابش هست</span></div></li>
+<li><i style="background:#E8352B"/><div><b>یادگیری پروژه‌محور</b><span>از جلسه اول با نمونه‌کار واقعی</span></div></li>
+<li><i style="background:#fff"/><div><b>حضوری و آنلاین</b><span>هر طور که راحت‌تری یاد بگیر</span></div></li>
+</ul></div></section>
+
+
+            <section class="o_arh_sec" id="ages"><div class="o_arh_wrap o_arh_center">
+<span class="o_arh_eyebrow"><i/>برای هر سنی یک شروع</span>
+<h2 class="o_arh_h2">کلاس مناسب سن، نه یک کلاس برای همه.</h2>
+<p class="o_arh_lead">کودک ۹ ساله و دانشجوی ۲۰ ساله یک‌جور یاد نمی‌گیرند. برای همین مسیر هر گروه سنی را جدا طراحی کرده‌ایم.</p>
+<div class="o_arh_ages" style="text-align:right">
+<a class="o_arh_age o_arh_age-y" href="/courses#kids"><span class="o_arh_age-n">۸–۱۲<small>سال</small></span><h3>کودکان</h3><p>برنامه‌نویسی با بازی و قطعات رنگی. منطق، حل مسئله و اعتمادبه‌نفس.</p><ul><li>اسکرچ</li><li>کار با کامپیوتر</li><li>تایپ</li></ul><span class="o_arh_age-go">دوره‌های کودکان ←</span></a>
+<a class="o_arh_age o_arh_age-b" href="/courses#python"><span class="o_arh_age-n">۱۲–۱۸<small>سال</small></span><h3>نوجوانان</h3><p>ساختن چیزهای واقعی: بازی، سایت، ربات. مهارتی که از هم‌کلاسی‌ها جلو می‌اندازد.</p><ul><li>پایتون</li><li>طراحی وب</li><li>هوش مصنوعی</li><li>ICDL</li></ul><span class="o_arh_age-go">دوره‌های نوجوانان ←</span></a>
+<a class="o_arh_age o_arh_age-r" href="/courses#icdl"><span class="o_arh_age-n">۱۸+<small>سال</small></span><h3>بزرگسالان و کارجویان</h3><p>مهارت‌هایی که در آگهی‌های استخدام می‌خواهند، با مدرک رسمی برای رزومه.</p><ul><li>ICDL</li><li>اکسل پیشرفته</li><li>شبکه</li><li>گرافیک</li></ul><span class="o_arh_age-go">دوره‌های بزرگسالان ←</span></a>
+</div></div></section>
+
+
+            <section class="o_arh_sec o_arh_sec-paper" id="courses"><div class="o_arh_wrap">
+<div class="o_arh_c-head"><div><span class="o_arh_eyebrow"><i/>دوره‌های آموزشی</span><h2 class="o_arh_h2">هر چیزی که با کامپیوتر<br/>می‌شود یاد گرفت.</h2></div><p>دوره‌ها برای بازار کار طراحی شده‌اند، نه فقط برای امتحان. همه با مدرک فنی و حرفه‌ای.</p></div>
+<div class="o_arh_grid"><t t-foreach="website._arh_get_courses(limit=8)" t-as="course"><a class="o_arh_course" t-att-href="course.website_url"><span t-attf-class="o_arh_cap o_arh_cap-#{course.arh_course_color or 'b'}" t-out="course.arh_course_badge or course.name[:2]"/><h3><t t-out="course.name"/><span t-if="course.arh_course_is_new" class="o_arh_tag-new">جدید</span></h3><p t-out="course.description_sale"/><div class="o_arh_meta"><span t-if="course.arh_course_age" t-out="course.arh_course_age"/><span t-if="course.arh_course_level" t-out="course.arh_course_level"/></div><div class="o_arh_course-foot"><span><t t-if="course.list_price"><span t-out="course.list_price" t-options="{'widget': 'monetary', 'display_currency': website.company_id.currency_id}"/></t><t t-else="">شهریه: تماس بگیرید</t></span><b>ثبت‌نام آنلاین ←</b></div></a></t></div>
+<div class="o_arh_center o_arh_grid-act" style="margin-top:44px"><a class="o_arh_key o_arh_key-blue o_arh_key-lg" href="/shop">فروشگاه دوره‌ها</a><a class="o_arh_key o_arh_key-light o_arh_key-lg" href="/courses">سرفصل کامل همه دوره‌ها</a></div>
+</div></section>
+
+
+            <section class="o_arh_sec" id="for-you"><div class="o_arh_wrap">
+<div class="o_arh_center"><span class="o_arh_eyebrow"><i/>یک آموزشگاه، دو نگاه</span><h2 class="o_arh_h2">والدین آرامش می‌خواهند،<br/>نوجوان‌ها هیجان.</h2><p class="o_arh_lead">ما هر دو را جدی گرفته‌ایم.</p></div>
+<div class="o_arh_split">
+<div class="o_arh_split-p"><span class="o_arh_tagline">برای پدر و مادرها</span><h3>خیالتان راحت باشد.</h3><ul>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>محیط امن و کنترل‌شده</b><span>مربیان باتجربه، کلاس‌های کوچک و فضای آموزشی مخصوص سن فرزندتان.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><div><b>گزارش پیشرفت ماهانه</b><span>حضور و غیاب پیامک می‌شود و هر ماه می‌بینید فرزندتان دقیقاً چه چیزی یاد گرفته.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><div><b>مدرک رسمی و آینده‌دار</b><span>مدرک فنی و حرفه‌ای که در رزومه، دانشگاه و مهاجرت به کار می‌آید.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></span><div><b>جلسه آزمایشی بدون تعهد</b><span>اول ببینید فرزندتان علاقه دارد، بعد ثبت‌نام کنید.</span></div></li>
+</ul><a class="o_arh_key o_arh_key-blue" href="/contact?who=parent">مشاوره رایگان برای فرزندم</a></div>
+<div class="o_arh_split-t"><span class="o_arh_t-code">while(true): learn()</span><span class="o_arh_tagline">برای خودت</span><h3>بساز، نشان بده، بدرخش.</h3><ul>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="16" cy="11" r=".8" fill="currentColor"/><circle cx="18" cy="13" r=".8" fill="currentColor"/></svg></span><div><b>بازی خودت را بساز</b><span>با پایتون و اسکرچ، به‌جای اینکه فقط بازی کنی، بازی طراحی می‌کنی.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><div><b>سایت و ربات تلگرام</b><span>پروژه‌هایی که می‌شود برای دوستانت فرستاد و واقعاً کار می‌کنند.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M17 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.3"/></svg></span><div><b>هم‌کلاسی‌های هم‌سن</b><span>کلاس‌ها بر اساس سن چیده می‌شوند؛ با آدم‌هایی که دغدغه‌شان مثل توست.</span></div></li>
+<li><span class="o_arh_ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><div><b>اولین درآمد</b><span>با نمونه‌کار و مدرک، از همین حالا پروژه‌های کوچک فریلنس بگیر.</span></div></li>
+</ul><a class="o_arh_key o_arh_key-yellow" href="/contact?who=teen">تعیین سطح رایگان</a></div>
+</div></div></section>
+
+
+            <section class="o_arh_sec o_arh_sec-paper" id="path"><div class="o_arh_wrap o_arh_center">
+<span class="o_arh_eyebrow"><i/>مسیر یادگیری</span>
+<h2 class="o_arh_h2">پنج قدم تا اولین شغل.</h2>
+<ol class="o_arh_steps"><li><span class="o_arh_step-n">۱</span><b>مشاوره و تعیین سطح</b><span>رایگان، تا بدانی از کجا شروع کنی</span></li><li><span class="o_arh_step-n">۲</span><b>پایه‌ی محکم</b><span>ICDL و مهارت‌های اصلی کامپیوتر</span></li><li><span class="o_arh_step-n">۳</span><b>تخصص</b><span>پایتون، طراحی وب یا گرافیک</span></li><li><span class="o_arh_step-n">۴</span><b>پروژه و نمونه‌کار</b><span>چیزی که به کارفرما نشان بدهی</span></li><li><span class="o_arh_step-n">۵</span><b>مدرک و بازار کار</b><span>مدرک فنی و حرفه‌ای و ورود به کار</span></li></ol>
+</div></section>
+
+
+            <section class="o_arh_sec" id="certificate"><div class="o_arh_wrap o_arh_cert">
+<div><span class="o_arh_eyebrow"><i/>مدرک فنی و حرفه‌ای</span><h2 class="o_arh_h2">یک برگه که<br/>درها را باز می‌کند.</h2>
+<p class="o_arh_lead">مدرک سازمان آموزش فنی و حرفه‌ای کشور، رسمی‌ترین مدرک مهارتی ایران است. آراهوش هنرجو را از کلاس تا روز آزمون همراهی می‌کند.</p>
+<ul class="o_arh_cert-list"><li>قابل استعلام آنلاین با کد رهگیری</li><li>قابل ترجمه رسمی برای مهاجرت و تحصیل خارج از کشور</li><li>امتیاز در استخدام‌های دولتی و شرکت‌های خصوصی</li><li>کلاس آمادگی آزمون کتبی و عملی، رایگان برای هنرجوها</li></ul>
+<a class="o_arh_key o_arh_key-blue" style="margin-top:32px" href="/faq">سؤالات درباره مدرک</a></div>
+<div class="o_arh_paper-cert" aria-hidden="true"><div class="o_arh_pc-top"><svg width="54" height="54" viewBox="0 0 124 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M30 112 L62 44" stroke="#E8352B" stroke-width="23" stroke-linecap="round" fill="none"/><rect x="28" y="82" width="86" height="15" rx="3" fill="#FFC81F"/><path d="M62 44 L96 112" stroke="#2D6CC0" stroke-width="23" stroke-linecap="round" fill="none"/><path d="M40 22 C47 12 55 12 61 19 S75 27 83 16" stroke="#141B2B" stroke-width="7.5" stroke-linecap="round" fill="none"/></svg><small>سازمان آموزش فنی و حرفه‌ای کشور</small></div>
+<div class="o_arh_pc-title">گواهینامه مهارت</div><div class="o_arh_pc-name">بدین‌وسیله گواهی می‌شود<b>سارا محمدی</b></div>
+<div class="o_arh_pc-rows"><div>استاندارد<b>برنامه‌نویس پایتون</b></div><div>مدت آموزش<b>۹۰ ساعت</b></div><div>نتیجه<b>قبول</b></div><div>کد رهگیری<b class="o_arh_mono">2546-0091</b></div></div>
+<div class="o_arh_seal">تأیید<br/>فنی و<br/>حرفه‌ای</div></div>
+</div></section>
+
+
+            <section class="o_arh_sec o_arh_sec-ink"><div class="o_arh_wrap o_arh_center">
+<span class="o_arh_eyebrow"><i/>آراهوش به زبان عدد</span><h2 class="o_arh_h2">نتیجه، نه فقط وعده.</h2>
+<div class="o_arh_stats" style="text-align:right"><div class="o_arh_stat"><b>+۲۰۰۰</b><span>هنرجوی فارغ‌التحصیل</span></div><div class="o_arh_stat"><b>۹۲٪</b><span>قبولی در آزمون فنی و حرفه‌ای</span></div><div class="o_arh_stat"><b>۸</b><span>نفر، حداکثر ظرفیت کلاس نوجوانان</span></div><div class="o_arh_stat"><b>+۱۰</b><span>سال تجربه آموزشی مربیان</span></div></div>
+</div></section>
+
+
+            <section class="o_arh_sec o_arh_sec-paper" id="reviews"><div class="o_arh_wrap o_arh_center">
+<span class="o_arh_eyebrow"><i/>از زبان خانواده‌ها</span><h2 class="o_arh_h2">حرف آن‌هایی که آمدند.</h2>
+<div class="o_arh_quotes" style="text-align:right">
+<figure class="o_arh_quote"><blockquote>پسرم قبلاً فقط بازی می‌کرد. حالا بعد از سه ماه، خودش یک بازی ساخته و به همه نشانش می‌دهد. گزارش‌های ماهانه هم خیلی کمک کرد.</blockquote><figcaption><span class="o_arh_av" style="background:#2D6CC0">م</span><div><b>مریم، مادر آرش</b><small>والد هنرجوی پایتون</small></div></figcaption></figure>
+<figure class="o_arh_quote"><blockquote>فکر می‌کردم برنامه‌نویسی سخت است. اینجا از جلسه اول کد زدیم. الان سایت شخصی خودم را دارم و دو پروژه کوچک هم گرفتم.</blockquote><figcaption><span class="o_arh_av" style="background:#E8352B">ن</span><div><b>نیلوفر، ۱۶ ساله</b><small>هنرجوی طراحی وب</small></div></figcaption></figure>
+<figure class="o_arh_quote"><blockquote>با مدرک ICDL و اکسل پیشرفته‌ای که اینجا گرفتم، در یک شرکت به‌عنوان کارمند اداری استخدام شدم. کلاس‌ها کاملاً کاربردی بود.</blockquote><figcaption><span class="o_arh_av" style="background:#B88A00">ر</span><div><b>رضا، ۲۴ ساله</b><small>هنرجوی ICDL و اکسل</small></div></figcaption></figure>
+</div></div></section>
+
+
+            <section class="o_arh_sec" id="guide"><div class="o_arh_wrap o_arh_guide">
+<article class="o_arh_prose">
+<span class="o_arh_eyebrow"><i/>راهنمای انتخاب</span>
+<h2>راهنمای کامل آموزش کامپیوتر در آموزشگاه فنی و حرفه‌ای</h2>
+<p>امروز تقریباً هیچ شغلی بدون کامپیوتر انجام نمی‌شود. از کارمند اداری و حسابدار گرفته تا برنامه‌نویس، طراح و تکنسین شبکه، همه به مهارت‌های کامپیوتری نیاز دارند. <strong>آموزشگاه آزاد فنی و حرفه‌ای آراهوش در درچه اصفهان</strong> با همین نگاه ساخته شده است: آموزش مهارتی که مستقیم به کار بیاید، همراه با <strong>مدرک معتبر فنی و حرفه‌ای</strong>.</p>
+<h3 id="g1">از کجا شروع کنیم؟</h3>
+<p>اگر کار با کامپیوتر را تازه شروع می‌کنید، بهترین نقطه شروع <a href="/courses#icdl">دوره ICDL</a> است. ICDL شامل مهارت‌های پایه مثل ویندوز، Word، Excel، PowerPoint و اینترنت است و تقریباً پیش‌نیاز همه مسیرهای بعدی محسوب می‌شود. اگر این مهارت‌ها را دارید، در جلسه تعیین سطح رایگان مستقیم سراغ تخصص مناسب شما می‌رویم.</p>
+<h3 id="g2">بهترین سن برای یادگیری برنامه‌نویسی</h3>
+<p>کودکان از ۸ سالگی می‌توانند با <a href="/courses#kids">آموزش برنامه‌نویسی کودکان با اسکرچ</a> شروع کنند؛ بدون تایپ کد و با قطعات رنگی. از حدود ۱۳ سالگی، <a href="/courses#python">آموزش پایتون برای نوجوانان</a> بهترین انتخاب است، چون پایتون ساده، قدرتمند و پایه‌ی هوش مصنوعی است. نوجوانی که امروز برنامه‌نویسی یاد می‌گیرد، در کنکور، دانشگاه و بازار کار چند قدم جلوتر است.</p>
+<h3 id="g3">کدام دوره برای بازار کار بهتر است؟</h3>
+<ul><li><strong>کار اداری و مالی:</strong> ICDL و <a href="/courses#excel">اکسل پیشرفته</a></li><li><strong>برنامه‌نویسی و هوش مصنوعی:</strong> پایتون و <a href="/courses#ai">هوش مصنوعی کاربردی</a></li><li><strong>فریلنسری و کار آنلاین:</strong> <a href="/courses#web">طراحی سایت</a> و <a href="/courses#graphic">گرافیک و فتوشاپ</a></li><li><strong>کار فنی و پشتیبانی IT:</strong> <a href="/courses#network">سخت‌افزار و شبکه</a></li></ul>
+<h3 id="g4">چرا مدرک فنی و حرفه‌ای مهم است؟</h3>
+<p>مدرک فنی و حرفه‌ای توسط سازمان آموزش فنی و حرفه‌ای کشور صادر می‌شود، رسمی و قابل استعلام است و امکان ترجمه رسمی دارد. این مدرک در استخدام‌ها امتیاز دارد و برای کسانی که قصد تحصیل یا کار در خارج از کشور دارند، سابقه مهارتی معتبری محسوب می‌شود.</p>
+<h3 id="g5">کلاس حضوری یا آنلاین؟</h3>
+<p>برای کودکان و نوجوانان کلاس حضوری را پیشنهاد می‌کنیم، چون تمرکز و ارتباط با مربی بیشتر است. بزرگسالانی که وقت محدودی دارند می‌توانند از <strong>کلاس‌های آنلاین زنده</strong> استفاده کنند. در هر دو حالت، مدرک یکسان است.</p>
+</article>
+<aside class="o_arh_side"><h3>هنوز مطمئن نیستی؟</h3><p>۲۰ دقیقه صحبت با مشاور آموزشی، رایگان و بدون تعهد.</p><a class="o_arh_key o_arh_key-blue" href="/contact">رزرو مشاوره رایگان</a>
+<nav class="o_arh_toc" aria-label="فهرست راهنما"><a href="#g1">از کجا شروع کنیم؟</a><a href="#g2">بهترین سن برنامه‌نویسی</a><a href="#g3">دوره مناسب بازار کار</a><a href="#g4">اهمیت مدرک فنی و حرفه‌ای</a><a href="#g5">حضوری یا آنلاین</a></nav></aside>
+</div></section>
+
+
+            <section class="o_arh_sec o_arh_sec-paper" id="faq"><div class="o_arh_wrap">
+<div class="o_arh_center"><span class="o_arh_eyebrow"><i/>سؤالات متداول</span><h2 class="o_arh_h2">سؤالی که شاید شما هم دارید.</h2></div>
+<div class="o_arh_faq"><details><summary>مدرک آموزشگاه آراهوش معتبر است؟</summary><p>بله. آراهوش آموزشگاه آزاد دارای مجوز از سازمان آموزش فنی و حرفه‌ای کشور است. پس از قبولی در آزمون، مدرک رسمی فنی و حرفه‌ای صادر می‌شود که با کد رهگیری قابل استعلام است و برای استخدام، ارائه به ادارات و ترجمه رسمی کاربرد دارد.</p></details><details><summary>فرزندم از چه سنی می‌تواند کلاس بیاید؟</summary><p>دوره‌های کودکان از ۸ سالگی شروع می‌شود (کامپیوتر و اسکرچ). نوجوانان از حدود ۱۲ تا ۱۳ سالگی می‌توانند ICDL و پایتون را شروع کنند. در جلسه تعیین سطح رایگان، بهترین نقطه شروع را با هم پیدا می‌کنیم.</p></details><details><summary>کلاس‌ها حضوری است یا آنلاین؟</summary><p>هر دو. کلاس‌های حضوری در آموزشگاه برگزار می‌شود و برای بیشتر دوره‌ها نسخه آنلاین زنده هم داریم. فیلم جلسات هم در اختیار هنرجو قرار می‌گیرد تا اگر جلسه‌ای را از دست داد، عقب نماند.</p></details><details><summary>هر کلاس چند نفر است؟</summary><p>کلاس‌های بزرگسالان حداکثر ۱۲ نفر و کلاس‌های کودکان و نوجوانان حداکثر ۸ نفر هستند تا مربی برای هر هنرجو وقت کافی داشته باشد.</p></details><details><summary>آیا قبل از ثبت‌نام می‌توانم مشاوره بگیرم؟</summary><p>بله، جلسه مشاوره و تعیین سطح کاملاً رایگان است. کافی است تماس بگیرید یا فرم تماس را پر کنید تا هماهنگ کنیم.</p></details><details><summary>شهریه را می‌شود قسطی پرداخت کرد؟</summary><p>بله، برای دوره‌های بلندمدت امکان پرداخت اقساطی وجود دارد. جزئیات شهریه هر دوره را در مشاوره رایگان دریافت کنید.</p></details><details><summary>والدین چطور از پیشرفت فرزندشان باخبر می‌شوند؟</summary><p>حضور و غیاب هر جلسه پیامک می‌شود و در پایان هر ماه گزارش پیشرفت به همراه پروژه‌های انجام‌شده برای والدین ارسال می‌شود.</p></details><details><summary>بعد از دوره، برای پیدا کردن کار کمک می‌کنید؟</summary><p>بله. در طول دوره نمونه‌کار واقعی می‌سازید و در انتها برای ساخت رزومه، آمادگی مصاحبه و معرفی به فرصت‌های کارآموزی راهنمایی‌تان می‌کنیم.</p></details></div>
+<div class="o_arh_center" style="margin-top:36px"><a class="o_arh_key o_arh_key-light" href="/faq">همه سؤالات</a></div>
+</div></section>
+
+
+            <section class="o_arh_sec" id="location"><div class="o_arh_wrap">
+<div class="o_arh_c-head"><div><span class="o_arh_eyebrow"><i/>آدرس آموزشگاه</span><h2 class="o_arh_h2">نزدیک‌تر از چیزی<br/>که فکر می‌کنی.</h2></div><p>خیابان آیت‌الله درچه، بین کوچه ۴ و کوچه ۶. <a class="o_arh_blue" style="font-weight:800" href="/location">راهنمای کامل مسیر ←</a></p></div>
+<div class="o_arh_mapbox"><div class="o_arh_map" role="img" aria-label="نقشه موقعیت آکادمی آراهوش"><svg class="o_arh_streets" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="420" fill="#E9EEF7"/>
+<g fill="#DCE4F1"><rect x="20" y="20" width="150" height="120" rx="10"/><rect x="205" y="20" width="230" height="120" rx="10"/><rect x="470" y="20" width="110" height="120" rx="10"/><rect x="20" y="300" width="560" height="100" rx="10"/></g>
+<g stroke="#fff" stroke-linecap="round" fill="none"><path d="M0 262 H600" stroke-width="34"/><path d="M188 0 V246" stroke-width="16"/><path d="M452 0 V246" stroke-width="16"/></g>
+<path d="M0 262 H600" stroke="#FFC81F" stroke-width="3" stroke-dasharray="14 10"/>
+<g font-family="Vazirmatn" font-weight="800" font-size="12" fill="#141B2B">
+<rect x="212" y="160" width="62" height="68" rx="8" fill="#FFFFFF" stroke="#C9D2E6" stroke-width="2"/><text x="243" y="200" text-anchor="middle" fill="#5A6378">مغازه</text>
+<rect x="280" y="160" width="62" height="68" rx="8" fill="#FFFFFF" stroke="#C9D2E6" stroke-width="2"/><text x="311" y="200" text-anchor="middle" fill="#5A6378">مغازه</text>
+<rect x="348" y="152" width="94" height="76" rx="10" fill="#2D6CC0" stroke="#141B2B" stroke-width="2"/><text x="395" y="196" text-anchor="middle" fill="#FFFFFF" font-size="14">آراهوش</text>
+</g>
+<g font-family="Vazirmatn" font-weight="700" font-size="13" fill="#5A6378"><text x="300" y="296" text-anchor="middle" font-size="14">خیابان آیت‌الله درچه</text><text x="176" y="60" transform="rotate(-90 176 60)" text-anchor="end">کوچه ۴</text><text x="440" y="60" transform="rotate(-90 440 60)" text-anchor="end">کوچه ۶</text></g>
+<g font-family="Vazirmatn" font-weight="800" font-size="13"><rect x="150" y="226" width="76" height="26" rx="8" fill="#141B2B"/><text x="188" y="244" text-anchor="middle" fill="#FFC81F">کوچه ۴</text><rect x="414" y="226" width="76" height="26" rx="8" fill="#141B2B"/><text x="452" y="244" text-anchor="middle" fill="#FFC81F">کوچه ۶</text></g>
+</svg><div class="o_arh_pin" style="left:66%;top:36%"><span class="o_arh_pin-b">آراهوش اینجاست</span><span class="o_arh_pin-dot"/></div></div>
+<div class="o_arh_map-info"><h3>به ما سر بزن.</h3><p class="o_arh_addr">اصفهان، درچه، خیابان آیت‌الله درچه، قبل از کوچه ۶، آموزشگاه آراهوش</p><span class="o_arh_open-now" data-open-text="الان باز هستیم" data-closed-text="الان بسته‌ایم، پیام بگذارید">ساعت کاری</span>
+<div class="o_arh_hours"><div><span>شنبه تا چهارشنبه، صبح</span><b>۹:۰۰ تا ۱۲:۰۰</b></div><div><span>شنبه تا چهارشنبه، عصر</span><b>۱۶:۰۰ تا ۱۸:۰۰</b></div><div><span>پنج‌شنبه و جمعه</span><b>تعطیل</b></div></div>
+<div class="o_arh_routes"><a class="o_arh_key o_arh_key-blue" href="https://nshn.ir/ba_bZlFBQxzpCP" rel="noopener">مسیریابی با نشان</a><a class="o_arh_key o_arh_key-light" href="https://balad.ir/location?latitude=32.620493&amp;longitude=51.555710&amp;zoom=17" rel="noopener">بلد</a><a class="o_arh_key o_arh_key-light" href="https://www.google.com/maps/search/?api=1&amp;query=32.620493,51.555710" rel="noopener">گوگل مپ</a></div></div></div>
+</div></section>
+
+            <section class="o_arh_cta"><div class="o_arh_wrap"><div class="o_arh_cta-box"><svg viewBox="0 0 124 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M30 112 L62 44" stroke="#E8352B" stroke-width="23" stroke-linecap="round" fill="none"/><rect x="28" y="82" width="86" height="15" rx="3" fill="#FFC81F"/><path d="M62 44 L96 112" stroke="#2D6CC0" stroke-width="23" stroke-linecap="round" fill="none"/><path d="M40 22 C47 12 55 12 61 19 S75 27 83 16" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" fill="none"/></svg>
+<div><h2>نمی‌دانی از کجا شروع کنی؟</h2><p>یک جلسه مشاوره و تعیین سطح رایگان رزرو کن؛ برای خودت یا فرزندت.</p></div>
+<div class="o_arh_cta-act"><a class="o_arh_key o_arh_key-yellow o_arh_key-lg" href="tel:+989913059242"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> تماس: <bdi dir="ltr">۰۹۹۱-۳۰۵-۹۲۴۲</bdi></a><a class="o_arh_key o_arh_key-light o_arh_key-lg" href="/contact">ارسال پیام و رزرو</a></div>
+</div></div></section>
+            <footer class="o_arh_ftr"><div class="o_arh_wrap">
+<div class="o_arh_ftr-top">
+<div><a class="o_arh_brand" href="/"><svg viewBox="0 0 124 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M30 112 L62 44" stroke="#E8352B" stroke-width="23" stroke-linecap="round" fill="none"/><rect x="28" y="82" width="86" height="15" rx="3" fill="#FFC81F"/><path d="M62 44 L96 112" stroke="#2D6CC0" stroke-width="23" stroke-linecap="round" fill="none"/><path d="M40 22 C47 12 55 12 61 19 S75 27 83 16" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" fill="none"/></svg><span><b>آراهوش</b><small>آموزش · رشد · آگاهی</small></span></a>
+<p>آموزشگاه آزاد فنی و حرفه‌ای آراهوش در درچه اصفهان؛ آموزش مهارت‌های کامپیوتر برای کودکان، نوجوانان و بزرگسالان، با مدرک معتبر و مسیر روشن تا بازار کار.</p>
+<div class="o_arh_socials"><a href="https://instagram.com/arahoosh" aria-label="اینستاگرام" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://t.me/arahoosh" aria-label="تلگرام" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></a><a href="https://wa.me/989913059242" aria-label="واتساپ" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg></a><a href="tel:+989913059242" aria-label="تماس تلفنی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a></div></div>
+<div><h4>دوره‌ها</h4><ul><li><a href="/courses#icdl">آموزش ICDL</a></li><li><a href="/courses#python">آموزش پایتون</a></li><li><a href="/courses#web">آموزش طراحی سایت</a></li><li><a href="/courses#excel">آموزش اکسل پیشرفته</a></li><li><a href="/courses#graphic">آموزش فتوشاپ</a></li><li><a href="/courses#network">آموزش سخت‌افزار و شبکه</a></li></ul></div>
+<div><h4>آراهوش</h4><ul><li><a href="/about">درباره ما و مأموریت</a></li><li><a href="/location">آدرس و مسیر</a></li><li><a href="/faq">سؤالات متداول</a></li><li><a href="/contact">تماس با ما</a></li><li><a href="/contact?who=parent">مشاوره برای والدین</a></li></ul></div>
+<div><h4>تماس</h4><ul><li>درچه، خیابان آیت‌الله درچه، قبل از کوچه ۶</li><li><a href="tel:+989913059242"><bdi dir="ltr">۰۹۹۱-۳۰۵-۹۲۴۲</bdi></a></li><li>شنبه تا چهارشنبه ۹ تا ۱۲ و ۱۶ تا ۱۸</li></ul>
+<div class="o_arh_badges"><span>جای نماد<br/>فنی و حرفه‌ای</span><span>جای نماد<br/>اعتماد</span></div></div>
+</div>
+<div class="o_arh_ftr-bot"><span>© ۱۴۰۵ آکادمی آراهوش. همه حقوق محفوظ است.</span><span>آموزشگاه آزاد فنی و حرفه‌ای کامپیوتر در درچه اصفهان</span></div>
+</div></footer>
+            <div class="o_arh_mbar"><a class="o_arh_key o_arh_key-yellow" href="tel:+989913059242">تماس فوری</a><a class="o_arh_key o_arh_key-blue" href="/contact">مشاوره رایگان</a></div>
+        </div>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["EducationalOrganization", "LocalBusiness"], "@id": "https://arahoosh.ir/#org", "name": "آکادمی آراهوش", "alternateName": ["آموزشگاه آراهوش", "Arahoosh Academy"], "url": "https://arahoosh.ir/", "logo": "https://arahoosh.ir/website_arahoosh/static/src/img/arahoosh_icon.svg", "image": "https://arahoosh.ir/website_arahoosh/static/src/img/arahoosh_icon.svg", "telephone": "+989913059242", "description": "آموزشگاه آزاد فنی و حرفه‌ای کامپیوتر در درچه اصفهان؛ آموزش ICDL، پایتون، طراحی وب، اکسل، فتوشاپ و شبکه برای کودکان، نوجوانان و بزرگسالان با مدرک معتبر فنی و حرفه‌ای.", "address": {"@type": "PostalAddress", "streetAddress": "اصفهان، درچه، خیابان آیت‌الله درچه، قبل از کوچه ۶، آموزشگاه آراهوش", "addressLocality": "درچه", "addressRegion": "اصفهان", "addressCountry": "IR"}, "geo": {"@type": "GeoCoordinates", "latitude": 32.620493, "longitude": 51.55571}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"], "opens": "09:00", "closes": "12:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"], "opens": "16:00", "closes": "18:00"}], "areaServed": ["درچه", "خمینی‌شهر", "اصفهان"], "priceRange": "$$", "sameAs": ["https://instagram.com/arahoosh", "https://t.me/arahoosh", "https://eitaa.com/arahoosh"]}, {"@type": "WebSite", "@id": "https://arahoosh.ir/#web", "url": "https://arahoosh.ir/", "name": "آکادمی آراهوش", "inLanguage": "fa-IR", "publisher": {"@id": "https://arahoosh.ir/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "مدرک آموزشگاه آراهوش معتبر است؟", "acceptedAnswer": {"@type": "Answer", "text": "بله. آراهوش آموزشگاه آزاد دارای مجوز از سازمان آموزش فنی و حرفه‌ای کشور است. پس از قبولی در آزمون، مدرک رسمی فنی و حرفه‌ای صادر می‌شود که با کد رهگیری قابل استعلام است و برای استخدام، ارائه به ادارات و ترجمه رسمی کاربرد دارد."}}, {"@type": "Question", "name": "فرزندم از چه سنی می‌تواند کلاس بیاید؟", "acceptedAnswer": {"@type": "Answer", "text": "دوره‌های کودکان از ۸ سالگی شروع می‌شود (کامپیوتر و اسکرچ). نوجوانان از حدود ۱۲ تا ۱۳ سالگی می‌توانند ICDL و پایتون را شروع کنند. در جلسه تعیین سطح رایگان، بهترین نقطه شروع را با هم پیدا می‌کنیم."}}, {"@type": "Question", "name": "کلاس‌ها حضوری است یا آنلاین؟", "acceptedAnswer": {"@type": "Answer", "text": "هر دو. کلاس‌های حضوری در آموزشگاه برگزار می‌شود و برای بیشتر دوره‌ها نسخه آنلاین زنده هم داریم. فیلم جلسات هم در اختیار هنرجو قرار می‌گیرد تا اگر جلسه‌ای را از دست داد، عقب نماند."}}, {"@type": "Question", "name": "هر کلاس چند نفر است؟", "acceptedAnswer": {"@type": "Answer", "text": "کلاس‌های بزرگسالان حداکثر ۱۲ نفر و کلاس‌های کودکان و نوجوانان حداکثر ۸ نفر هستند تا مربی برای هر هنرجو وقت کافی داشته باشد."}}, {"@type": "Question", "name": "آیا قبل از ثبت‌نام می‌توانم مشاوره بگیرم؟", "acceptedAnswer": {"@type": "Answer", "text": "بله، جلسه مشاوره و تعیین سطح کاملاً رایگان است. کافی است تماس بگیرید یا فرم تماس را پر کنید تا هماهنگ کنیم."}}, {"@type": "Question", "name": "شهریه را می‌شود قسطی پرداخت کرد؟", "acceptedAnswer": {"@type": "Answer", "text": "بله، برای دوره‌های بلندمدت امکان پرداخت اقساطی وجود دارد. جزئیات شهریه هر دوره را در مشاوره رایگان دریافت کنید."}}, {"@type": "Question", "name": "والدین چطور از پیشرفت فرزندشان باخبر می‌شوند؟", "acceptedAnswer": {"@type": "Answer", "text": "حضور و غیاب هر جلسه پیامک می‌شود و در پایان هر ماه گزارش پیشرفت به همراه پروژه‌های انجام‌شده برای والدین ارسال می‌شود."}}, {"@type": "Question", "name": "بعد از دوره، برای پیدا کردن کار کمک می‌کنید؟", "acceptedAnswer": {"@type": "Answer", "text": "بله. در طول دوره نمونه‌کار واقعی می‌سازید و در انتها برای ساخت رزومه، آمادگی مصاحبه و معرفی به فرصت‌های کارآموزی راهنمایی‌تان می‌کنیم."}}]}]}</script>
+        </xpath>
+    </template>
+</odoo>

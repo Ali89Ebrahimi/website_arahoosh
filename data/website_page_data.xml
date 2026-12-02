@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="courses_page" model="website.page">
+        <field name="url">/courses</field>
+        <field name="view_id" ref="courses"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+        <field name="track" eval="True"/>
+        <field name="website_meta_title">دوره‌های آموزش کامپیوتر آراهوش | ICDL، پایتون، طراحی سایت، اکسل و فتوشاپ</field>
+        <field name="website_meta_description">سرفصل، مدت و شرایط سنی دوره‌های آراهوش: ICDL، برنامه‌نویسی پایتون، طراحی وب، اکسل پیشرفته، فتوشاپ، شبکه، هوش مصنوعی و برنامه‌نویسی کودکان؛ همه با مدرک فنی و حرفه‌ای.</field>
+    </record>
+    <record id="about_page" model="website.page">
+        <field name="url">/about</field>
+        <field name="view_id" ref="about"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+        <field name="track" eval="True"/>
+        <field name="website_meta_title">درباره آکادمی آراهوش | مأموریت، داستان و مربیان آموزشگاه</field>
+        <field name="website_meta_description">آراهوش یعنی آراستن هوش. با مأموریت، ارزش‌ها و مربیان آموزشگاه آزاد فنی و حرفه‌ای کامپیوتر آراهوش در درچه اصفهان آشنا شوید.</field>
+    </record>
+    <record id="location_page" model="website.page">
+        <field name="url">/location</field>
+        <field name="view_id" ref="location"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+        <field name="track" eval="True"/>
+        <field name="website_meta_title">آدرس آموزشگاه کامپیوتر آراهوش در درچه اصفهان | مسیریابی و ساعت کاری</field>
+        <field name="website_meta_description">آدرس آکادمی آراهوش در درچه اصفهان، مسیریابی با نشان، بلد و گوگل مپ، دسترسی با تاکسی و خودرو و ساعت کاری آموزشگاه.</field>
+    </record>
+    <record id="contact_page" model="website.page">
+        <field name="url">/contact</field>
+        <field name="view_id" ref="contact"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+        <field name="track" eval="True"/>
+        <field name="website_meta_title">تماس با آموزشگاه کامپیوتر آراهوش | مشاوره و ثبت‌نام رایگان</field>
+        <field name="website_meta_description">تماس با آکادمی آراهوش در درچه اصفهان: تلفن، واتساپ، تلگرام و فرم رزرو مشاوره و تعیین سطح رایگان برای دوره‌های ICDL، پایتون، طراحی وب و کلاس کامپیوتر کودکان.</field>
+    </record>
+    <record id="faq_page" model="website.page">
+        <field name="url">/faq</field>
+        <field name="view_id" ref="faq"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+        <field name="track" eval="True"/>
+        <field name="website_meta_title">سؤالات متداول آموزشگاه کامپیوتر آراهوش | مدرک، شهریه، ثبت‌نام</field>
+        <field name="website_meta_description">پاسخ سؤالات رایج درباره مدرک فنی و حرفه‌ای، سن مناسب، کلاس حضوری و آنلاین، شهریه اقساطی، آزمون و ثبت‌نام در آکادمی آراهوش.</field>
+    </record>
+</odoo>

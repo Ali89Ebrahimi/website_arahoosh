@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Every sellable, published product in this eCommerce category is a
+         course: it is listed on /shop, /courses, the homepage and the contact
+         form. Add new courses in Sales or eCommerce, no HTML needed. -->
+    <record id="public_category_courses" model="product.public.category">
+        <field name="name">دوره‌های آموزشی</field>
+        <field name="sequence">1</field>
+    </record>
+
+    <record id="product_course_icdl" model="product.template">
+        <field name="name">مهارت‌های هفتگانه ICDL</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">10</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">ویندوز، Word، Excel، PowerPoint و اینترنت؛ پایه‌ی هر شغلی.</field>
+        <field name="arh_course_slug">icdl</field>
+        <field name="arh_course_badge">ICDL</field>
+        <field name="arh_course_color">y</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش ICDL در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">ICDL یا گواهینامه بین‌المللی کاربری کامپیوتر، اولین قدم برای هر کسی است که می‌خواهد با کامپیوتر کار کند. در این دوره کار با ویندوز، تایپ ده‌انگشتی، Word، Excel، PowerPoint، اینترنت و ایمیل را به‌صورت کاملاً عملی یاد می‌گیرید و در پایان، مدرک فنی و حرفه‌ای دریافت می‌کنید که برای استخدام در ادارات و شرکت‌ها معتبر است.</field>
+        <field name="arh_course_age">۱۲ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۸۰ ساعت</field>
+        <field name="arh_course_level">مقدماتی</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">مفاهیم پایه فناوری اطلاعات
+کار با ویندوز و مدیریت فایل
+تایپ ده‌انگشتی فارسی و انگلیسی
+واژه‌پردازی با Word
+صفحه‌گسترده با Excel
+ارائه با PowerPoint
+اینترنت، ایمیل و امنیت
+آمادگی آزمون فنی و حرفه‌ای</field>
+    </record>
+
+    <record id="product_course_python" model="product.template">
+        <field name="name">برنامه‌نویسی پایتون</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">20</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">از صفر تا اولین پروژه واقعی؛ بهترین نقطه شروع برنامه‌نویسی.</field>
+        <field name="arh_course_slug">python</field>
+        <field name="arh_course_badge">py</field>
+        <field name="arh_course_color">b</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش پایتون در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">پایتون محبوب‌ترین زبان برنامه‌نویسی دنیا برای شروع است و در هوش مصنوعی، تحلیل داده و ساخت ربات کاربرد دارد. در این دوره از نوشتن اولین خط کد تا ساخت بازی، ربات تلگرام و پروژه‌های واقعی پیش می‌روید. مناسب نوجوانانی که عاشق ساختن هستند و بزرگسالانی که می‌خواهند وارد بازار کار برنامه‌نویسی شوند.</field>
+        <field name="arh_course_age">۱۳ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۹۰ ساعت</field>
+        <field name="arh_course_level">صفر تا پیشرفته</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">متغیر، شرط و حلقه
+توابع و ساختار داده
+کار با فایل و خطاها
+برنامه‌نویسی شیءگرا
+ساخت بازی با Pygame
+ساخت ربات تلگرام
+مقدمه تحلیل داده
+پروژه پایانی و نمونه‌کار</field>
+    </record>
+
+    <record id="product_course_web" model="product.template">
+        <field name="name">طراحی وب</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">30</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">HTML، CSS و JavaScript؛ سایت خودت را از صفر بساز.</field>
+        <field name="arh_course_slug">web</field>
+        <field name="arh_course_badge">&lt;/&gt;</field>
+        <field name="arh_course_color">r</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش طراحی سایت در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">در دوره طراحی وب یاد می‌گیرید یک سایت واقعی و واکنش‌گرا را از صفر بسازید؛ از ساختار صفحه با HTML و ظاهر حرفه‌ای با CSS تا تعامل با JavaScript. در پایان دوره، سایت شخصی یا نمونه‌کار خودتان را آنلاین می‌کنید؛ چیزی که برای کارفرما یا مشتری فریلنس قابل نمایش است.</field>
+        <field name="arh_course_age">۱۴ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۱۰۰ ساعت</field>
+        <field name="arh_course_level">صفر تا پیشرفته</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">ساختار صفحه با HTML
+استایل‌دهی با CSS
+طراحی واکنش‌گرا (موبایل)
+Flexbox و Grid
+مبانی JavaScript
+کار با فرم و API
+اصول سئو و سرعت سایت
+انتشار سایت نمونه‌کار</field>
+    </record>
+
+    <record id="product_course_excel" model="product.template">
+        <field name="name">اکسل پیشرفته</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">40</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">فرمول‌نویسی، داشبورد و گزارش‌گیری برای کار اداری و مالی.</field>
+        <field name="arh_course_slug">excel</field>
+        <field name="arh_course_badge">fx</field>
+        <field name="arh_course_color">y</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش اکسل پیشرفته در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">اکسل پرتقاضاترین مهارت در آگهی‌های استخدام اداری و مالی است. در این دوره فرمول‌های کاربردی، جداول محوری (Pivot Table)، نمودار و داشبورد مدیریتی را با داده‌های واقعی کار می‌کنید تا گزارش‌هایی بسازید که مدیرها عاشقشان می‌شوند.</field>
+        <field name="arh_course_age">۱۶ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۴۰ ساعت</field>
+        <field name="arh_course_level">متوسط</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">فرمول‌ها و توابع پرکاربرد
+VLOOKUP و XLOOKUP
+جدول محوری Pivot Table
+نمودار و داشبورد
+اعتبارسنجی و فرمت شرطی
+گزارش‌گیری مالی و اداری</field>
+    </record>
+
+    <record id="product_course_graphic" model="product.template">
+        <field name="name">گرافیک و فتوشاپ</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">50</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">طراحی پوستر، پست شبکه‌های اجتماعی و هویت بصری.</field>
+        <field name="arh_course_slug">graphic</field>
+        <field name="arh_course_badge">Ps</field>
+        <field name="arh_course_color">b</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش فتوشاپ در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">اگر اهل خلاقیتی، طراحی گرافیک یکی از سریع‌ترین راه‌ها برای کسب درآمد است. در این دوره با فتوشاپ و ایلاستریتور کار می‌کنید و پست اینستاگرام، پوستر، لوگو و هویت بصری طراحی می‌کنید؛ همراه با اصول رنگ، تایپوگرافی فارسی و ترکیب‌بندی.</field>
+        <field name="arh_course_age">۱۳ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۶۰ ساعت</field>
+        <field name="arh_course_level">مقدماتی</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">محیط فتوشاپ و لایه‌ها
+روتوش و اصلاح عکس
+تایپوگرافی فارسی
+طراحی پست شبکه‌های اجتماعی
+مبانی ایلاستریتور و لوگو
+ساخت نمونه‌کار گرافیک</field>
+    </record>
+
+    <record id="product_course_network" model="product.template">
+        <field name="name">سخت‌افزار و شبکه</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">60</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">اسمبل و عیب‌یابی کامپیوتر و راه‌اندازی شبکه.</field>
+        <field name="arh_course_slug">network</field>
+        <field name="arh_course_badge">LAN</field>
+        <field name="arh_course_color">r</field>
+        <field name="arh_course_is_new" eval="False"/>
+        <field name="arh_course_subtitle">آموزش سخت‌افزار و شبکه در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">یک مهارت کاملاً فنی و پول‌ساز: قطعات کامپیوتر را می‌شناسید، سیستم اسمبل می‌کنید، ویندوز نصب و عیب‌یابی می‌کنید و یک شبکه کوچک اداری را راه می‌اندازید. مناسب کسانی که می‌خواهند کار پشتیبانی IT یا تعمیرات کامپیوتر را شروع کنند.</field>
+        <field name="arh_course_age">۱۵ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۷۰ ساعت</field>
+        <field name="arh_course_level">متوسط</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">شناخت قطعات و اسمبل
+نصب و عیب‌یابی ویندوز
+مبانی شبکه و کابل‌کشی
+راه‌اندازی مودم و روتر
+اشتراک‌گذاری و امنیت شبکه
+پشتیبانی IT در محیط کار</field>
+    </record>
+
+    <record id="product_course_kids" model="product.template">
+        <field name="name">کامپیوتر و اسکرچ برای کودکان</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">70</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">برنامه‌نویسی با بازی و قطعات رنگی؛ فکر کردن مثل یک مهندس.</field>
+        <field name="arh_course_slug">kids</field>
+        <field name="arh_course_badge">Sc</field>
+        <field name="arh_course_color">k</field>
+        <field name="arh_course_is_new" eval="True"/>
+        <field name="arh_course_subtitle">آموزش برنامه نویسی کودکان در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">کودکان با اسکرچ (Scratch) و قطعات رنگی، بدون نیاز به تایپ کد، بازی و انیمیشن می‌سازند و منطق، حل مسئله و تفکر خلاق را تمرین می‌کنند. کلاس‌ها کوتاه، بازی‌محور و با حداکثر ۸ نفر برگزار می‌شوند و والدین در پایان هر ماه گزارش پیشرفت دریافت می‌کنند.</field>
+        <field name="arh_course_age">۸ تا ۱۲ سال</field>
+        <field name="arh_course_duration">حدود ۳۶ ساعت</field>
+        <field name="arh_course_level">کودکان</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">آشنایی با کامپیوتر و ماوس
+مفهوم دستور و ترتیب
+ساخت انیمیشن ساده
+طراحی بازی اول
+حلقه و شرط با قطعات
+جشن نمایش پروژه برای خانواده</field>
+    </record>
+
+    <record id="product_course_ai" model="product.template">
+        <field name="name">هوش مصنوعی کاربردی</field>
+        <field name="type">service</field>
+        <field name="sale_ok" eval="True"/>
+        <field name="purchase_ok" eval="False"/>
+        <!-- Set the real tuition here (or in Sales > Products). 0 shows "call for tuition" on our pages. -->
+        <field name="list_price">0</field>
+        <field name="is_published" eval="True"/>
+        <field name="website_sequence">80</field>
+        <field name="public_categ_ids" eval="[(4, ref('website_arahoosh.public_category_courses'))]"/>
+        <field name="description_sale">ChatGPT، تولید تصویر و ابزارهای AI برای درس و کار.</field>
+        <field name="arh_course_slug">ai</field>
+        <field name="arh_course_badge">AI</field>
+        <field name="arh_course_color">k</field>
+        <field name="arh_course_is_new" eval="True"/>
+        <field name="arh_course_subtitle">آموزش هوش مصنوعی در درچه اصفهان، با مدرک فنی و حرفه‌ای</field>
+        <field name="arh_course_intro">هوش مصنوعی شکل درس خواندن و کار کردن را عوض کرده است. در این دوره یاد می‌گیرید چطور درست از ابزارهایی مثل ChatGPT، تولید تصویر و دستیارهای هوشمند استفاده کنید؛ برای تحقیق، یادگیری سریع‌تر، تولید محتوا و افزایش بهره‌وری، همراه با اخلاق و امنیت استفاده از AI.</field>
+        <field name="arh_course_age">۱۴ سال به بالا</field>
+        <field name="arh_course_duration">حدود ۳۰ ساعت</field>
+        <field name="arh_course_level">مقدماتی</field>
+        <field name="arh_course_mode">حضوری و آنلاین</field>
+        <field name="arh_course_syllabus">هوش مصنوعی به زبان ساده
+نوشتن پرامپت حرفه‌ای
+AI برای درس و تحقیق
+تولید تصویر و محتوا
+اتوماسیون کارهای تکراری
+اخلاق و امنیت در AI</field>
+    </record>
+
+</odoo>
