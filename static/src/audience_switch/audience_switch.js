@@ -7,7 +7,7 @@ import { registry } from "@web/core/registry";
  * in the website builder.
  */
 export class AudienceSwitch extends Interaction {
-    static selector = ".o_arh_hero";
+    static selector = ".o_arh_root .o_arh_hero";
     dynamicContent = {
         ".o_arh_who_btn": { "t-on-click": (ev) => this.onWhoClick(ev) },
     };

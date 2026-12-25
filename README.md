@@ -1,85 +1,94 @@
-# Arahoosh Academy Website (`website_arahoosh`)
+# Arahoosh Academy Website (`website_arahoosh`) 2.0.0
 
 Odoo 20 addon. Adds the Arahoosh pages as real Odoo website pages (editable in
-the website builder, with SEO metadata and structured data) and a contact form
-that creates CRM leads.
+the website builder, with SEO metadata and structured data), one shared footer,
+and a contact form that creates CRM leads.
 
-## What it installs
+**Upgrading from 1.1.0?** Read `RELEASE-2.0.0.md` first. The upgrade replaces
+builder edits on the module's pages.
+
+## Pages
 
 | URL | What |
 | --- | --- |
-| `/` | Homepage (replaces the content of the stock homepage) |
-| `/courses` | Every published course product, with syllabus, price, "buy online" and Course structured data |
-| `/about` | Mission, story, values, teachers |
+| `/` | Homepage: audience picker, demos, first 8 courses, certificate path, latest blog posts, FAQ, map |
+| `/courses` | Every published course product, with syllabus, price, audience filter |
+| `/about` | Story, values, numbers, licence |
 | `/location` | Address, map links (Neshan, Balad, Google), how to get there |
-| `/faq` | FAQ with FAQPage structured data |
-| `/contact` | Chat-style lead form + contact channels; `/contactus` redirects here (301) |
+| `/faq` | FAQ with search |
+| `/contact` | Lead form and contact channels; `/contactus` redirects here (301) |
+| `/shop` | Odoo eCommerce with the Arahoosh colours, title block and footer |
 
-| `/shop` | Odoo eCommerce, restyled with the Arahoosh colors, hero and footer |
+## Editing in the website builder
 
-## Courses = products (no static HTML)
+- **Footer:** one footer for every page, the shop and the blog. Edit it on any
+  page and it changes everywhere. It holds the closing call to action, the
+  columns and the mobile call bar. The year, the hours and the course links are
+  plain text.
+- **Sections** are named "Arahoosh: ..." in the builder. They can be edited,
+  moved, duplicated and removed. They are not offered in the insert panel.
+- **Live data** (course cards, blog posts) comes from the records. Edit the
+  product or the post, not the card.
+- While editing, all tabs and demo panes are shown so each one can be edited.
 
-The module depends on **Sales** (`sale_management`) and **eCommerce**
-(`website_sale`). A course is any sellable, published product in the
-eCommerce category **دوره‌های آموزشی**. The 8 original courses are created as
-products on install (price 0 = "call for tuition"; set the real price).
+## Courses = products
 
-To add a course: Sales > Products > New, type Service, set the price, tab
-*Sales/eCommerce*: category "دوره‌های آموزشی", publish. Tab **Course (website)**:
-anchor (e.g. `unity`), badge, color, age, duration, level, syllabus (one
-topic per line). It then shows on `/shop`, `/courses`, the homepage grid and
-as a choice in the contact form (leads get a "دوره: <name>" tag).
+A course is any sellable, published product in the eCommerce category
+**دوره‌های آموزشی**. The 8 original courses are created on install with price 0
+("call for tuition").
 
-Every course card and block links to its shop page; the shop page shows the
-course facts and syllabus under the add-to-cart block.
+To add one: Sales > Products > New, type Service, set the price, category
+"دوره‌های آموزشی", publish. Tab **Course (website)**: anchor (for example
+`unity`), badge, colour, age, duration, level, syllabus (one topic per line),
+and **Audience filter** (children, teenagers, adults; none ticked means the
+course shows under every filter). It then appears on `/shop`, `/courses` and in
+the contact form. The homepage lists the first 8 in shop order, so move a new
+course up to feature it.
+
+## Leads
+
+Leads land in **CRM** with tags (audience, courses, in person/online), source
+"Arahoosh website form", phone normalised to `09xxxxxxxxx` (Persian digits OK).
+The form works without JavaScript.
+
+## Structured data
+
+Built in `models/website.py` (`_arh_jsonld`): organisation, breadcrumbs, course
+list on `/courses`, FAQ on `/faq`. The FAQ entries are read from the page, so
+they follow your edits.
+
+The organisation name, address, phones, coordinates and hours are **set in the
+code** (`_arh_organization_jsonld`). If they change in the footer, change them
+there too.
+
+## Colours and header
+
+Red `#E5372F`, blue `#2F6DB5` (dark `#1C4C8E`), yellow `#FBBF24`, ink
+`#111827`. Odoo's header and menus are kept and restyled, with two buttons
+("ثبت‌نام آنلاین" and "مشاوره رایگان").
 
 ## Online payment
 
 Website > Configuration > Payment Providers: activate a provider and set the
-company currency (Rial/Toman). Odoo core ships no Iranian gateway: install a
-provider module for Zarinpal, IDPay, Pay.ir, Sep, etc. (Odoo Apps store or
-your PSP), then enable it there. "Wire Transfer" works as a manual fallback.
+company currency. Odoo ships no Iranian gateway: install a provider module for
+your payment company. "Wire Transfer" works as a manual fallback.
 
-## Header and colors
+## New install
 
-The header gets two branded buttons ("ثبت‌نام آنلاین" to /shop and
-"مشاوره رایگان" to /contact) and Arahoosh styling; Odoo buttons
-(`btn-primary` blue, `btn-secondary` yellow) use the keyboard-key look on all
-pages. Styles live in `static/src/site/site.scss`.
+1. Copy `website_arahoosh/` into your addons path and restart Odoo.
+2. Apps > Update Apps List, install "Arahoosh Academy Website".
+3. Activate Persian (fa_IR) and make it the website's default language.
+4. Set the header logo (`static/src/img/arahoosh_icon.svg`) and the theme
+   colours above.
 
-Leads land in **CRM** with tags (audience, courses, in person/online), source
-"Arahoosh website form", phone normalised to `09xxxxxxxxx` (Persian digits OK).
+## Developing
 
-## Install
-
-1. Copy `website_arahoosh/` into your custom addons path.
-2. Restart Odoo, Apps > Update Apps List, install "Arahoosh Academy Website".
-3. Settings > Languages: activate Persian (fa_IR), set it as the website's
-   default language (Website > Settings).
-4. Website > Edit: set the header logo (`static/src/img/arahoosh_icon.svg`)
-   and Theme colors: red `#E8352B`, blue `#2D6CC0`, yellow `#FFC81F`,
-   ink `#141B2B`.
-
-## Before going live: replace placeholders
-
-Search the `views/` folder for these and put real values in (or edit them
-afterwards in the website builder):
-
-- done: phone/WhatsApp 0991-305-9242, address (درچه، خیابان آیت‌الله درچه، قبل از کوچه ۶),
-  coordinates 32.620493,51.555710, Neshan link, hours (Sat-Wed 9-12 and 16-18)
-- the two "مغازه" boxes on the small map: put the real shop names in the SVG
-- social handles `@arahoosh` (Telegram, Instagram, Eitaa, Bale)
-- domain `https://arahoosh.ir` inside the `application/ld+json` blocks
-- stats (+2000, 92%), testimonials, teacher names, license number (۰۰۰۰): real data only
-- course prices (seeded at 0)
-
-## Notes
-
-- If you had already edited the homepage in the builder, Odoo keeps your
-  edited copy. Website > Site > Pages > Home, or "Reset" the view, to see
-  the new one.
-- Our pages and the shop/product pages hide Odoo's footer and show the
-  Arahoosh one. Blog, cart and checkout keep Odoo's footer.
-- The stylesheet is written right-to-left and is excluded from Odoo's
-  automatic RTL mirroring on purpose.
-- Tests: `odoo-bin -d <db> -i website_arahoosh --test-tags /website_arahoosh`
+- `static/src/design/design.css` is generated from the design's CSS. Do not
+  edit it; Odoo-specific rules go in `odoo.css`. Both are written right-to-left
+  and excluded from Odoo's RTL mirroring.
+- `static/src/design/*.js` and most page views are generated by `build/`
+  (shipped beside the module in the source archive). Regenerating overwrites
+  manual edits to them.
+- `static/src/pages/pages.scss` and the three older scripts remain for website
+  copies that still hold 1.x blocks.
+- Tests: `odoo-bin -d <empty db> -i website_arahoosh --test-tags /website_arahoosh --stop-after-init`

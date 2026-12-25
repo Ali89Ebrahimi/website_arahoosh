@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="faq_default_1" model="arh.course.faq"><field name="sequence">10</field><field name="question">مدرک آموزشگاه آراهوش معتبر است؟</field><field name="answer">بله. آراهوش آموزشگاه آزاد دارای مجوز از سازمان آموزش فنی و حرفه‌ای کشور است. پس از قبولی در آزمون، مدرک رسمی فنی و حرفه‌ای صادر می‌شود که با کد رهگیری قابل استعلام است.</field></record>
+    <record id="faq_default_2" model="arh.course.faq"><field name="sequence">20</field><field name="question">برای کلاس، لپ‌تاپ لازم دارم؟</field><field name="answer">خیر. در آموزشگاه برای هر هنرجو یک کامپیوتر آماده است. داشتن کامپیوتر در خانه برای تمرین بهتر است، اما الزامی نیست.</field></record>
+    <record id="faq_default_3" model="arh.course.faq"><field name="sequence">30</field><field name="question">شهریه را می‌شود قسطی پرداخت کرد؟</field><field name="answer">بله، برای دوره‌های بلندمدت امکان پرداخت اقساطی وجود دارد. جزئیات شهریه هر دوره را در مشاوره رایگان دریافت کنید.</field></record>
+</odoo>

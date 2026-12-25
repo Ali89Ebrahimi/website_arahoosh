@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<odoo>
+<odoo noupdate="1">
     <record id="courses_page" model="website.page">
         <field name="url">/courses</field>
         <field name="view_id" ref="courses"/>

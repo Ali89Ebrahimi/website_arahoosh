@@ -4,6 +4,31 @@ from odoo import api, fields, models
 from odoo.exceptions import ValidationError
 
 _ARH_SLUG_RE = re.compile(r'[^a-z0-9-]+')
+_ARH_AUDIENCES = ('kid', 'teen', 'adult')
+_ARH_CATEGORIES = {
+    'icdl': 'office', 'excel': 'office', 'python': 'code', 'android': 'code',
+    'python-advanced': 'code', 'android-intermediate': 'code', 'graphic': 'design',
+    'web': 'design', 'network': 'tech', 'kids': 'kids', 'ai': 'ai', 'ai-content': 'ai',
+}
+# Guess the artwork from the course name when the anchor is empty. Order matters.
+_ARH_KEYWORDS = (
+    ('icdl', ('icdl',)), ('kids', ('اسکرچ', 'کودک')),
+    ('ai-content', ('تولید محتوا',)), ('ai', ('هوش مصنوعی',)),
+    ('python-advanced', ('پایتون پیشرفته',)), ('python', ('پایتون',)),
+    ('android-intermediate', ('اندروید متوسطه', 'اندروید پیشرفته')), ('android', ('اندروید',)),
+    ('excel', ('اکسل',)), ('graphic', ('فتوشاپ', 'گرافیک')),
+    ('network', ('شبکه',)), ('web', ('طراحی سایت', 'طراحی وب')),
+)
+_ARH_TONES = {'y': 'yellow', 'b': 'blue', 'r': 'red', 'k': 'ink'}
+# Audience of the courses the module knows, used to fill an empty choice.
+_ARH_DEFAULT_AUDIENCES = {
+    'icdl': _ARH_AUDIENCES,
+    'kids': ('kid',),
+    **dict.fromkeys((
+        'python', 'web', 'graphic', 'excel', 'network', 'ai', 'android',
+        'android-intermediate', 'python-advanced', 'ai-content',
+    ), ('teen', 'adult')),
+}
 
 
 class ProductTemplate(models.Model):
@@ -27,6 +52,9 @@ class ProductTemplate(models.Model):
         string="Badge color", default='b',
     )
     arh_course_is_new = fields.Boolean(string="Show 'new' tag")
+    arh_for_kid = fields.Boolean(string="For children")
+    arh_for_teen = fields.Boolean(string="For teenagers")
+    arh_for_adult = fields.Boolean(string="For adults")
     arh_course_subtitle = fields.Char(string="SEO subtitle", translate=True)
     arh_course_intro = fields.Text(string="Course introduction", translate=True)
     arh_course_age = fields.Char(string="Age", translate=True)
@@ -66,6 +94,54 @@ class ProductTemplate(models.Model):
         self.ensure_one()
         return self.arh_course_slug or 'course-%d' % self.id
 
+    def _arh_art_key(self):
+        self.ensure_one()
+        if self.arh_course_slug in _ARH_CATEGORIES:
+            return self.arh_course_slug
+        name = (self.name or '').lower()
+        return next((key for key, words in _ARH_KEYWORDS if any(w in name for w in words)), '')
+
+    def _arh_category(self):
+        self.ensure_one()
+        return _ARH_CATEGORIES.get(self._arh_art_key(), '')
+
+    def _arh_card_topics(self):
+        """Short topic names for the back of a card: no bullet, no description."""
+        self.ensure_one()
+        topics = (re.split('[:：؛]', line.lstrip(' •▪◾●-*'))[0].strip()
+                  for line in self._arh_syllabus_lines())
+        return [topic for topic in topics if topic][:4]
+
+    def _arh_search_text(self):
+        self.ensure_one()
+        return ' '.join(filter(None, [
+            self.name, self._arh_art_key(), self.description_sale,
+            self.arh_course_subtitle, self.arh_course_syllabus]))
+
     def _arh_syllabus_lines(self):
         self.ensure_one()
         return [line.strip() for line in (self.arh_course_syllabus or '').splitlines() if line.strip()]
+
+    def _arh_groups(self):
+        """Audience filters of /courses that show this course. With nothing
+        ticked it shows under all of them."""
+        self.ensure_one()
+        groups = [who for who in _ARH_AUDIENCES if self['arh_for_%s' % who]]
+        return ' '.join(groups or _ARH_AUDIENCES)
+
+    def _arh_tone(self):
+        self.ensure_one()
+        return _ARH_TONES.get(self.arh_course_color, 'blue')
+
+    def _arh_badge(self):
+        self.ensure_one()
+        return self.arh_course_badge or (self.name or '')[:2]
+
+    @api.model
+    def _arh_set_default_audiences(self):
+        """Tick the audience of known courses that have none yet."""
+        courses = self.with_context(active_test=False).search(
+            [('arh_course_slug', 'in', list(_ARH_DEFAULT_AUDIENCES))])
+        for course in courses:
+            if not any(course['arh_for_%s' % who] for who in _ARH_AUDIENCES):
+                course.write({'arh_for_%s' % who: True for who in _ARH_DEFAULT_AUDIENCES[course.arh_course_slug]})

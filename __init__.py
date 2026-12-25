@@ -61,3 +61,6 @@ def post_init_hook(env):
                 'url_to': '/contact',
                 'redirect_type': '301',
             })
+
+    env['website'].search([])._arh_setup_footer()
+    env['product.template']._arh_set_default_audiences()

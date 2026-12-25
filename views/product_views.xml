@@ -26,6 +26,14 @@
                             <field name="arh_course_mode"/>
                         </group>
                     </group>
+                    <group string="Audience filter on /courses" name="arahoosh_audience">
+                        <group>
+                            <field name="arh_for_kid"/>
+                            <field name="arh_for_teen"/>
+                            <field name="arh_for_adult"/>
+                        </group>
+                        <div class="text-muted">Leave all empty to show the course under every filter.</div>
+                    </group>
                     <group string="Texts">
                         <field name="arh_course_subtitle"/>
                         <field name="arh_course_intro"/>

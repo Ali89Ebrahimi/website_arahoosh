@@ -35,7 +35,7 @@ function isOpenNow() {
  * "Open now" badge, computed in the visitor's browser against Tehran time.
  */
 export class OpenHours extends Interaction {
-    static selector = ".o_arh_open-now";
+    static selector = ".o_arh_root .o_arh_open-now";
 
     start() {
         const open = isOpenNow();

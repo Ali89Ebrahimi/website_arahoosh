@@ -1,78 +1,122 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <!-- Arahoosh footer, reused on the shop and product pages so /shop looks
-         like the rest of the site. -->
-    <template id="arh_site_footer" name="Arahoosh Footer (shop)">
-        <div class="o_arh_root o_arh_shop_footer">
-            <footer class="o_arh_ftr"><div class="o_arh_wrap">
-<div class="o_arh_ftr-top">
-<div><a class="o_arh_brand" href="/"><svg viewBox="0 0 124 124" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M30 112 L62 44" stroke="#E8352B" stroke-width="23" stroke-linecap="round" fill="none"/><rect x="28" y="82" width="86" height="15" rx="3" fill="#FFC81F"/><path d="M62 44 L96 112" stroke="#2D6CC0" stroke-width="23" stroke-linecap="round" fill="none"/><path d="M40 22 C47 12 55 12 61 19 S75 27 83 16" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" fill="none"/></svg><span><b>آراهوش</b><small>آموزش · رشد · آگاهی</small></span></a>
-<p>آموزشگاه آزاد فنی و حرفه‌ای آراهوش در درچه اصفهان؛ آموزش مهارت‌های کامپیوتر برای کودکان، نوجوانان و بزرگسالان، با مدرک معتبر و مسیر روشن تا بازار کار.</p>
-<div class="o_arh_socials"><a href="https://instagram.com/arahoosh" aria-label="اینستاگرام" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://t.me/arahoosh" aria-label="تلگرام" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></a><a href="https://wa.me/989913059242" aria-label="واتساپ" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></svg></a><a href="tel:+989913059242" aria-label="تماس تلفنی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a></div></div>
-<div><h4>دوره‌ها</h4><ul><li><a href="/courses#icdl">آموزش ICDL</a></li><li><a href="/courses#python">آموزش پایتون</a></li><li><a href="/courses#web">آموزش طراحی سایت</a></li><li><a href="/courses#excel">آموزش اکسل پیشرفته</a></li><li><a href="/courses#graphic">آموزش فتوشاپ</a></li><li><a href="/courses#network">آموزش سخت‌افزار و شبکه</a></li></ul></div>
-<div><h4>آراهوش</h4><ul><li><a href="/about">درباره ما و مأموریت</a></li><li><a href="/location">آدرس و مسیر</a></li><li><a href="/faq">سؤالات متداول</a></li><li><a href="/contact">تماس با ما</a></li><li><a href="/contact?who=parent">مشاوره برای والدین</a></li></ul></div>
-<div><h4>تماس</h4><ul><li>درچه، خیابان آیت‌الله درچه، قبل از کوچه ۶</li><li><a href="tel:+989913059242"><bdi dir="ltr">۰۹۹۱-۳۰۵-۹۲۴۲</bdi></a></li><li>شنبه تا چهارشنبه ۹ تا ۱۲ و ۱۶ تا ۱۸</li></ul>
-<div class="o_arh_badges"><span>جای نماد<br/>فنی و حرفه‌ای</span><span>جای نماد<br/>اعتماد</span></div></div>
+    <!-- Kept: website copies made by the builder may still call it. -->
+    <template id="arh_site_footer" name="Arahoosh Footer (unused)"><t/></template>
+
+    <template id="arh_course_card" name="Arahoosh: course flip card">
+        <t t-set="anchor" t-value="course._arh_anchor()"/>
+        <t t-set="tone" t-value="course._arh_tone()"/>
+<article class="o_arh_flip" t-att-data-category="course._arh_category()" t-att-data-search="course._arh_search_text()" data-flipped="false" data-reveal="true">
+<div class="o_arh_flip_inner">
+<div t-attf-class="o_arh_face o_arh_face_front o_arh_tone_#{tone}">
+<div class="o_arh_face_art"><t t-call="website_arahoosh.arh_course_art" art_slug="course._arh_art_key()" art_badge="course._arh_badge()"/></div>
+<h3><a t-att-href="course.website_url" t-out="course.name"/> <span t-if="course.arh_course_is_new" class="o_arh_new">جدید</span></h3>
+<p t-out="course.description_sale or course.arh_course_subtitle"/>
+<button type="button" class="o_arh_turn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>چه چیزی یاد می‌گیرم؟<span class="o_arh_sr"> برگرداندن کارت <t t-out="course.name"/></span></button>
 </div>
-<div class="o_arh_ftr-bot"><span>© ۱۴۰۵ آکادمی آراهوش. همه حقوق محفوظ است.</span><span>آموزشگاه آزاد فنی و حرفه‌ای کامپیوتر در درچه اصفهان</span></div>
-</div></footer>
-            <div class="o_arh_mbar"><a class="o_arh_key o_arh_key-yellow" href="tel:+989913059242">تماس فوری</a><a class="o_arh_key o_arh_key-blue" href="/contact">مشاوره رایگان</a></div>
-        </div>
+<div t-attf-class="o_arh_face o_arh_face_back o_arh_tone_#{tone}">
+<div class="o_arh_face_head"><span t-attf-class="o_arh_badge o_arh_tone_#{tone}" dir="ltr" aria-hidden="true" t-out="course._arh_badge()"/><h4 t-out="course.name"/><button type="button" class="o_arh_turn_back" t-attf-aria-label="برگشت به روی کارت #{course.name}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+<t t-set="topics" t-value="course._arh_card_topics()"/>
+<ul class="o_arh_face_list" t-if="topics"><li t-foreach="topics" t-as="topic" t-out="topic"/></ul>
+<p t-elif="course.arh_course_intro" t-out="course.arh_course_intro"/>
+<ul class="o_arh_meta"><li t-if="course.arh_course_age" t-out="course.arh_course_age"/><li t-if="course.arh_course_duration" t-out="course.arh_course_duration"/><li t-if="course.arh_course_mode" t-out="course.arh_course_mode"/></ul>
+<a class="o_arh_key o_arh_key_light" t-att-href="course.website_url">صفحه دوره و ثبت‌نام</a>
+<span class="o_arh_face_price"><t t-if="course.list_price">شهریه: <span t-out="course.list_price" t-options="{'widget': 'monetary', 'display_currency': website.company_id.currency_id}"/></t><t t-else="">شهریه: تماس بگیرید</t></span>
+</div>
+</div>
+</article>
     </template>
 
     <template id="arh_shop_hero" name="Arahoosh Shop Hero">
-        <div class="o_arh_root o_arh_shop_hero">
-            <section class="o_arh_phero o_arh_sec-grid"><div class="o_arh_wrap"><nav class="o_arh_crumbs" aria-label="مسیر صفحه"><a href="/">خانه</a><a href="/courses">دوره‌ها</a><span>فروشگاه</span></nav>
-<h1>ثبت‌نام <span class="o_arh_hl">آنلاین</span> دوره‌ها.</h1><p class="o_arh_lead">دوره را انتخاب کن، شهریه را آنلاین پرداخت کن و جایت را در کلاس قطعی کن. سؤال داری؟ <a class="o_arh_blue" style="font-weight:800" href="/contact">مشاوره رایگان</a>.</p></div></section>
-        </div>
+        <section class="o_arh_phero o_arh_ui" data-art="shop">
+            <div class="o_arh_wrap o_arh_phero_grid">
+                <div>
+                    <nav class="o_arh_crumbs" aria-label="مسیر صفحه"><ol><li><a href="/">خانه</a></li><li><span aria-current="page">فروشگاه</span></li></ol></nav>
+                    <h1 t-field="website.arh_shop_title"/>
+                    <p class="o_arh_lead" t-field="website.arh_shop_lead"/>
+                    <label class="o_arh_search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="o_arh_sr">جست‌وجوی دوره</span><input type="search" placeholder="مثلاً پایتون یا اکسل"/></label>
+                </div>
+                <svg class="o_arh_illo" viewBox="0 0 420 250" fill="none" stroke="#111827" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="40" y="48" width="110" height="142" rx="14" fill="#fff"></rect><rect x="166" y="34" width="110" height="156" rx="14" fill="#DCEBFF"></rect><rect x="292" y="56" width="92" height="134" rx="14" fill="#E3EEFF"></rect><circle cx="95" cy="94" r="24" fill="#3B82F4"></circle><circle cx="221" cy="86" r="28" fill="#E5483D"></circle><circle cx="338" cy="98" r="22" fill="#F3B403"></circle><path d="M62 138h66M62 158h46M190 134h62M190 154h42M312 140h52M312 158h34"></path><g class="o_arh_float_slow"><circle cx="190" cy="150" r="54" fill="#ffffffaa" stroke-width="9"></circle><path d="m229 190 46 40" stroke-width="16"></path></g><path d="M20 232h180"></path></svg>
+            </div>
+        </section>
     </template>
 
-    <!-- Shop list -->
-    <template id="arh_shop_products" inherit_id="website_sale.products" name="Arahoosh: shop look">
-        <xpath expr="//div[@id='wrap']" position="before">
-            <t t-set="no_footer" t-value="True"/>
-            <t t-call="website_arahoosh.arh_shop_hero"/>
-        </xpath>
+    <!-- /shop without a category or search term shows the designed course list.
+         Category, search and pagination URLs keep Odoo's own shop. -->
+    <template id="arh_shop_products" inherit_id="website_sale.products" name="Arahoosh: shop look" priority="100">
         <xpath expr="//div[@id='wrap']" position="attributes">
             <attribute name="class" add="o_arh_shop" separator=" "/>
+            <attribute name="t-if">category or search</attribute>
         </xpath>
-        <xpath expr="//div[@id='wrap']" position="after">
-            <t t-call="website_arahoosh.arh_site_footer"/>
-        </xpath>
-    </template>
-
-    <!-- Product page: course facts, syllabus and consultation CTA -->
-    <template id="arh_shop_product" inherit_id="website_sale.product" name="Arahoosh: course product page">
         <xpath expr="//div[@id='wrap']" position="before">
-            <t t-set="no_footer" t-value="True"/>
-        </xpath>
-        <xpath expr="//div[@id='wrap']" position="attributes">
-            <attribute name="class" add="o_arh_shop" separator=" "/>
-        </xpath>
-        <xpath expr="//div[@id='wrap']" position="inside">
-            <div t-if="product.arh_is_course" class="o_arh_root o_arh_course_extra">
-                <section class="o_arh_sec o_arh_sec-paper"><div class="o_arh_wrap">
-                    <article class="o_arh_cblock" t-att-id="product._arh_anchor()">
-                        <div class="o_arh_cblock-h"><span t-attf-class="o_arh_cap o_arh_cap-#{product.arh_course_color or 'b'}" t-out="product.arh_course_badge or product.name[:2]"/><div><h2>درباره این دوره</h2><span t-if="product.arh_course_subtitle" class="o_arh_sub" t-out="product.arh_course_subtitle"/></div></div>
-                        <p t-if="product.arh_course_intro" t-out="product.arh_course_intro"/>
-                        <div class="o_arh_facts"><div t-if="product.arh_course_age">سن<b t-out="product.arh_course_age"/></div><div t-if="product.arh_course_duration">مدت<b t-out="product.arh_course_duration"/></div><div t-if="product.arh_course_level">سطح<b t-out="product.arh_course_level"/></div><div t-if="product.arh_course_mode">نوع کلاس<b t-out="product.arh_course_mode"/></div></div>
-                        <t t-set="syllabus" t-value="product._arh_syllabus_lines()"/>
-                        <t t-if="syllabus"><h3 style="font-size:19px;font-weight:900;margin-top:28px">سرفصل‌ها</h3><ul class="o_arh_syl"><li t-foreach="syllabus" t-as="topic" t-out="topic"/></ul></t>
-                        <div class="o_arh_cblock-act"><a class="o_arh_key o_arh_key-light" t-attf-href="/contact?course=#{product._arh_anchor()}">قبل از ثبت‌نام، مشاوره رایگان</a><a class="o_arh_key o_arh_key-light" t-attf-href="/courses##{product._arh_anchor()}">همه دوره‌ها</a></div>
-                    </article>
-                </div></section>
+            <div t-if="not category and not search" id="wrap" class="o_arh_shop_page">
+                <t t-call="website_arahoosh.arh_shop_hero"/>
+                <section class="o_arh_shop_list o_arh_sec o_arh_sec_tight o_arh_paper o_arh_ui">
+                    <div class="o_arh_wrap">
+                        <h2 class="o_arh_sr">فهرست دوره‌ها</h2>
+                        <t t-set="courses" t-value="website._arh_get_courses()"/>
+                        <div class="o_arh_chips" role="group" aria-label="دسته‌بندی"><button type="button" data-category="all" aria-pressed="true">همه</button><button type="button" data-category="code" aria-pressed="false">برنامه‌نویسی</button><button type="button" data-category="office" aria-pressed="false">اداری</button><button type="button" data-category="design" aria-pressed="false">طراحی</button><button type="button" data-category="ai" aria-pressed="false">هوش مصنوعی</button><button type="button" data-category="tech" aria-pressed="false">فنی</button><button type="button" data-category="kids" aria-pressed="false">کودک</button></div>
+                        <p class="o_arh_count" aria-live="polite"><t t-out="website._arh_fa_digits(len(courses))"/> دوره</p>
+                        <div class="o_arh_course_grid"><t t-foreach="courses" t-as="course"><t t-call="website_arahoosh.arh_course_card" course="course"/></t></div>
+                        <div class="o_arh_empty" hidden="hidden"><h2>دوره‌ای با این نام پیدا نشد.</h2><p>دسته‌بندی یا عبارت جست‌وجو را تغییر دهید.</p><a class="o_arh_key o_arh_key_blue" href="/contact">پرسیدن از مشاور</a></div>
+                    </div>
+                </section>
+                <div class="oe_structure oe_empty" id="oe_structure_arh_shop_bottom"/>
             </div>
         </xpath>
-        <xpath expr="//div[@id='wrap']" position="after">
-            <t t-call="website_arahoosh.arh_site_footer"/>
+    </template>
+
+    <template id="arh_shop_product" inherit_id="website_sale.product" name="Arahoosh: course product page" priority="100">
+        <xpath expr="//div[@id='wrap']" position="attributes">
+            <attribute name="class" add="o_arh_shop" separator=" "/>
+            <attribute name="t-attf-class">#{'o_arh_course_page' if product.arh_is_course else ''}</attribute>
+        </xpath>
+        <xpath expr="//t[@t-call='website_sale.shop_product_images']" position="before">
+            <div t-if="product.arh_is_course and product._arh_art_key()" class="o_arh_product_art o_arh_ui">
+                <t t-call="website_arahoosh.arh_course_art" art_slug="product._arh_art_key()" art_badge="product._arh_badge()"/>
+            </div>
+        </xpath>
+        <xpath expr="//t[@t-call='website_sale.container_dropzone_above_price']" position="after">
+            <div t-if="product.arh_is_course" class="o_arh_ui o_arh_product_info">
+                <p t-if="product.arh_course_subtitle or not website.is_public_user()" class="o_arh_lead" t-field="product.arh_course_subtitle"/>
+                <dl class="o_arh_facts"><div t-if="product.arh_course_age"><dt>سن</dt><dd><span t-field="product.arh_course_age"/></dd></div><div t-if="product.arh_course_duration"><dt>مدت</dt><dd><span t-field="product.arh_course_duration"/></dd></div><div t-if="product.arh_course_level"><dt>سطح</dt><dd><span t-field="product.arh_course_level"/></dd></div><div t-if="product.arh_course_mode"><dt>نوع کلاس</dt><dd><span t-field="product.arh_course_mode"/></dd></div></dl>
+                <div class="o_arh_row"><a class="o_arh_key o_arh_key_light" t-att-href="website._arh_tel()">تماس برای ثبت‌نام</a><a class="o_arh_key o_arh_key_light" t-attf-href="/contact?course=#{product._arh_anchor()}">درخواست مشاوره</a></div>
+            </div>
+        </xpath>
+        <xpath expr="//div[@id='wrap']" position="inside">
+            <div t-if="product.arh_is_course" class="o_arh_course_extra">
+                <section class="o_arh_sec o_arh_sec_tight o_arh_ui">
+                    <div class="o_arh_wrap o_arh_product_body">
+                        <div>
+                            <h2 class="o_arh_h3" t-field="website.arh_title_about"/>
+                            <p t-if="product.arh_course_intro or not website.is_public_user()" t-field="product.arh_course_intro"/><p t-else="" t-out="product.description_sale"/>
+                            <t t-set="topics" t-value="product._arh_syllabus_lines()"/>
+                            <t t-if="topics"><h2 class="o_arh_h3" t-field="website.arh_title_syllabus"/>
+                                <ol class="o_arh_timeline"><li t-foreach="topics" t-as="topic"><span t-out="website._arh_fa_digits(topic_index + 1)"/><t t-out="topic"/></li></ol></t>
+                            <div class="o_arh_extra" t-field="product.arh_extra_html"/>
+                        </div>
+                        <aside>
+                            <h2 class="o_arh_h3" t-field="website.arh_title_faq"/>
+                            <div class="o_arh_faq"><details t-foreach="product._arh_faqs()" t-as="faq" name="product-faq"><summary><div class="o_arh_faq_q" t-field="faq.question"/><span aria-hidden="true"/></summary><p t-field="faq.answer"/></details></div>
+                            <div class="arh-more"><a href="/location">نشانی و ساعت مراجعه به آراهوش</a><a href="/shop">همه دوره‌ها</a></div>
+                        </aside>
+                    </div>
+                </section>
+                <t t-set="related" t-value="website._arh_related_courses(product)"/>
+                <section t-if="related" class="o_arh_sec o_arh_paper o_arh_ui">
+                    <div class="o_arh_wrap"><h2 class="o_arh_h2" t-field="website.arh_title_related"/>
+                        <div class="o_arh_course_grid"><t t-foreach="related" t-as="course"><t t-call="website_arahoosh.arh_course_card" course="course"/></t></div>
+                    </div>
+                </section>
+                <div class="oe_structure oe_empty" id="oe_structure_arh_product_bottom"/>
+            </div>
         </xpath>
     </template>
 
-    <!-- Header: branded call-to-action (replaces Odoo's "Contact Us" button) -->
+    <!-- Kept so that updates from older versions find the record. -->
     <template id="arh_header_cta" inherit_id="website.header_call_to_action" name="Arahoosh: header buttons">
         <xpath expr="//a" position="replace">
-            <a href="/shop" class="btn btn-secondary o_arh_hdr_btn o_arh_hdr_btn-shop">ثبت‌نام آنلاین</a>
-            <a href="/contact" class="oe_unremovable btn btn-primary btn_cta o_arh_hdr_btn">مشاوره رایگان</a>
+            <a href="/contact" class="oe_unremovable btn btn-primary btn_cta">مشاوره رایگان</a>
         </xpath>
     </template>
 </odoo>

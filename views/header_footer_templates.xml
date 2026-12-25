@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Design header. Menu entries still come from the website menu editor.
+         High priority: applied after Odoo's own header variants. -->
+    <template id="arh_header" inherit_id="website.layout" name="Arahoosh: header" priority="1000">
+        <xpath expr="//header" position="replace">
+            <header t-if="not no_header" id="top" class="o_arh_header o_arh_ui" data-hidden="false">
+                <t t-set="path" t-value="request.httprequest.path"/>
+                <t t-set="menus" t-value="website.menu_id.child_id.filtered('is_visible')"/>
+                <t t-set="qty" t-value="request.session.get('website_sale_cart_quantity') or 0"/>
+                <div class="o_arh_header_bar">
+                    <a class="o_arh_brand" href="/"><svg class="o_arh_logo" width="46" height="46" viewBox="12 9 105 106" aria-hidden="true" focusable="false"><path class="o_arh_logo_red" fill="#D9392E" d="M52.6 18.5C49.5 46 37 74 18.6 95.4L31.8 91.5C42 79 51 64 58.6 49Z"/><path class="o_arh_logo_blue" fill="#3B82F4" d="M57 13H74.5C75 48 86 84 103.8 109.5L103 110.6H82C67 82 57 47 57 13Z"/><path class="o_arh_logo_bar" fill="#F3B403" d="M64 77.8C50 89 33 98 16.2 103.4L22.8 110.9C42 108.5 58 103 74 97Z"/><path class="o_arh_logo_chip" fill="#F3B403" d="M89.9 67.1L108.4 58.4L113.1 78.4L96.2 87Z"/></svg><span><b t-out="website.arh_brand_name"/><small t-out="website.arh_slogan"/></span></a>
+                    <nav class="o_arh_nav" aria-label="منوی اصلی"><ul>
+                        <li t-foreach="menus" t-as="menu">
+                            <t t-set="subs" t-value="menu.child_id.filtered('is_visible')"/>
+                            <a t-att-href="menu.url" t-att-aria-current="'page' if menu.url != '/' and (path == menu.url or path.startswith(menu.url + '/')) else None" t-out="menu.name"/>
+                            <ul t-if="subs" class="o_arh_sub"><li t-foreach="subs" t-as="child"><a t-att-href="child.url" t-out="child.name"/></li></ul>
+                        </li>
+                        <li class="o_arh_nav_mark" aria-hidden="true"/>
+                    </ul></nav>
+                    <div class="o_arh_header_actions">
+                        <a t-if="not website.is_public_user()" class="o_arh_icon_btn" href="/my" aria-label="حساب من"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><a t-if="website.is_public_user()" class="o_arh_icon_btn" href="/web/login" aria-label="ورود"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><a t-if="website.is_public_user()" class="o_arh_signup" href="/web/signup">ثبت‌نام</a>
+                        <a class="o_arh_icon_btn o_arh_header_cart" href="/shop/cart" aria-label="سبد خرید"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.2 11h10.6L20 7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><sup t-attf-class="my_cart_quantity #{'d-none' if not qty else ''}" t-out="qty"/></a>
+                        <a class="o_arh_icon_btn o_arh_header_call" t-att-href="website._arh_tel()" aria-label="تماس"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3h2.6l1.6 4.4-2 1.5a12 12 0 0 0 6.3 6.3l1.5-2L21 14.8v2.6A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z"/></svg></a>
+                        <a class="o_arh_key o_arh_key_blue o_arh_header_cta" t-att-href="website.arh_header_cta_url or '/contact'" t-out="website.arh_header_cta_text"/>
+                        <button type="button" class="o_arh_icon_btn o_arh_header_menu" popovertarget="arh-menu" aria-label="باز کردن منو"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+                    </div>
+                </div>
+                <div id="arh-menu" popover="auto" class="o_arh_sheet" aria-label="منو">
+                    <div class="o_arh_sheet_top"><a class="o_arh_brand" href="/"><svg class="o_arh_logo" width="46" height="46" viewBox="12 9 105 106" aria-hidden="true" focusable="false"><path class="o_arh_logo_red" fill="#D9392E" d="M52.6 18.5C49.5 46 37 74 18.6 95.4L31.8 91.5C42 79 51 64 58.6 49Z"/><path class="o_arh_logo_blue" fill="#3B82F4" d="M57 13H74.5C75 48 86 84 103.8 109.5L103 110.6H82C67 82 57 47 57 13Z"/><path class="o_arh_logo_bar" fill="#F3B403" d="M64 77.8C50 89 33 98 16.2 103.4L22.8 110.9C42 108.5 58 103 74 97Z"/><path class="o_arh_logo_chip" fill="#F3B403" d="M89.9 67.1L108.4 58.4L113.1 78.4L96.2 87Z"/></svg><span><b t-out="website.arh_brand_name"/><small t-out="website.arh_slogan"/></span></a><button type="button" class="o_arh_icon_btn o_arh_sheet_close" popovertarget="arh-menu" popovertargetaction="hide" aria-label="بستن منو"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+                    <nav><t t-foreach="menus" t-as="menu"><a t-att-href="menu.url" t-att-aria-current="'page' if menu.url != '/' and (path == menu.url or path.startswith(menu.url + '/')) else None" t-out="menu.name"/><t t-foreach="menu.child_id.filtered('is_visible')" t-as="child"><a class="o_arh_sheet_sub" t-att-href="child.url" t-out="child.name"/></t></t><a href="/shop/cart">سبد خرید</a></nav><div class="o_arh_sheet_auth"><t t-if="website.is_public_user()"><a class="o_arh_key o_arh_key_blue" href="/web/login">ورود</a><a class="o_arh_key o_arh_key_light" href="/web/signup">ثبت‌نام</a></t><t t-else=""><a class="o_arh_key o_arh_key_blue" href="/my">حساب من</a><a class="o_arh_key o_arh_key_light" href="/web/session/logout?redirect=/">خروج</a></t></div>
+                    <a class="o_arh_key o_arh_key_yellow o_arh_key_lg" t-att-href="website._arh_tel()"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3h2.6l1.6 4.4-2 1.5a12 12 0 0 0 6.3 6.3l1.5-2L21 14.8v2.6A2.6 2.6 0 0 1 18.4 20 15.4 15.4 0 0 1 4 5.6 2.6 2.6 0 0 1 6.6 3Z"/></svg><bdi dir="ltr" t-out="website._arh_fa_digits(website.arh_phone)"/></a>
+                </div>
+            </header>
+        </xpath>
+    </template>
+
+    <!-- Trust seal at the very bottom. Outside #footer, so that saving the
+         footer in the builder cannot freeze a copy of the code into the view. -->
+    <template id="arh_enamad" inherit_id="website.layout" name="Arahoosh: enamad" priority="1000">
+        <xpath expr="//footer" position="inside">
+            <div t-if="not no_footer and website.arh_enamad_code" class="o_arh_enamad" t-out="website._arh_enamad_html()"/>
+        </xpath>
+    </template>
+
+    <record id="arh_website_form" model="ir.ui.view">
+        <field name="name">website.form.arahoosh</field>
+        <field name="model">website</field>
+        <field name="inherit_id" ref="website.view_website_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Arahoosh" name="arh_enamad">
+                    <group string="Contact form"><field name="arh_lead_email"/><field name="arh_lead_user_id"/></group>
+                    <group string="Header"><field name="arh_brand_name"/><field name="arh_slogan"/><field name="arh_phone"/><field name="arh_header_cta_text"/><field name="arh_header_cta_url"/></group>
+                    <group string="Shop and course pages"><field name="arh_shop_title"/><field name="arh_shop_lead"/><field name="arh_title_about"/><field name="arh_title_syllabus"/><field name="arh_title_faq"/><field name="arh_title_related"/></group>
+                    <field name="arh_enamad_code" placeholder="Paste the enamad embed code here"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

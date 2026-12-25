@@ -1,0 +1,98 @@
+/* What Odoo and the module's own markup need on top of design.css.
+   Written right-to-left, so Odoo must not mirror it. */
+/*!rtl:begin:ignore*/
+
+/* Page spacing: unlike the design header, Odoo's header does not cover the page. */
+.o_arh_hero.o_arh_ui { padding: 32px 0 76px; }
+.o_arh_phero.o_arh_ui { padding-top: 36px; }
+.o_arh_ui .o_arh_filter { position: static; }
+.o_arh_ui .o_arh_more { flex-wrap: wrap; gap: 12px; }
+
+/* State set by the scripts. */
+.o_arh_ui [hidden],
+.o_arh_ui[hidden] { display: none !important; }
+.o_arh_ui [data-extra="true"],
+.o_arh_ui .o_arh_demo_python code em:empty { display: none; }
+.o_arh_ui .o_arh_demo_office[data-app="word"] .o_arh_window > :not(.o_arh_doc),
+.o_arh_ui .o_arh_demo_office[data-app="excel"] .o_arh_window > :not(.o_arh_sheetx),
+.o_arh_ui .o_arh_demo_office[data-app="slide"] .o_arh_window > :not(.o_arh_slidex),
+.o_arh_ui .o_arh_demo_office:not([data-app="excel"]) .o_arh_add_row { display: none; }
+
+/* Contact form */
+.o_arh_ui .o_arh_q { width: 100%; min-width: 0; }
+.o_arh_ui legend.o_arh_msg { display: block; width: fit-content; margin-bottom: 10px; }
+.o_arh_ui .o_arh_pill { position: relative; display: inline-flex; margin: 0; cursor: pointer; }
+.o_arh_ui .o_arh_pill input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.o_arh_ui .o_arh_pill span {
+    display: flex; align-items: center; min-height: 44px; padding: 4px 18px;
+    border: 2px solid #858da1; border-radius: 12px; background: #fff;
+    font-weight: 700; font-size: 15px;
+    transition: transform .14s var(--out), background-color .2s, border-color .2s, color .2s;
+}
+.o_arh_ui .o_arh_pill input:checked + span { border-color: var(--ink); background: var(--ink); color: #fff; }
+.o_arh_ui .o_arh_pill input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.o_arh_ui .o_arh_pill:active span { transform: scale(.96); }
+.o_arh_ui .o_arh_fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.o_arh_ui .o_arh_field { display: block; margin: 0; }
+.o_arh_ui .o_arh_field > span { display: block; margin-bottom: 6px; font-weight: 800; font-size: 14px; }
+.o_arh_ui .o_arh_field input,
+.o_arh_ui .o_arh_field textarea {
+    width: 100%; min-height: 48px; padding: 10px 16px;
+    border: 2px solid #858da1; border-radius: 12px; background: #fff; color: var(--ink);
+    font-size: 16px; transition: border-color .2s;
+}
+.o_arh_ui .o_arh_field input:focus,
+.o_arh_ui .o_arh_field textarea:focus { border-color: var(--blue); }
+.o_arh_ui .o_arh_field input[dir="ltr"] { text-align: right; }
+.o_arh_ui .o_arh_field_wide { grid-column: 1 / -1; }
+.o_arh_ui .o_arh_hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); opacity: 0; }
+.o_arh_ui .o_arh_form_error { width: 100%; padding: 10px 16px; border-radius: 12px; background: #fdecea; color: var(--red-d); font-weight: 800; }
+.o_arh_ui .o_arh_send { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.o_arh_ui .o_arh_send small { color: var(--muted); font-size: 13px; }
+.o_arh_ui .o_arh_sending [type="submit"] { opacity: .6; pointer-events: none; }
+.o_arh_ui .o_arh_lead_form .o_arh_done { display: none; padding: 32px 22px; }
+.o_arh_ui .o_arh_lead_form.o_arh_sent .o_arh_done { display: flex; }
+.o_arh_ui .o_arh_lead_form.o_arh_sent .o_arh_chat_log { display: none; }
+.o_arh_ui .o_arh_done > b { font-size: 22px; }
+
+@media (max-width: 600px) {
+    .o_arh_ui .o_arh_fields { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Odoo's footer colour scheme styles every link: restore the design colours. */
+.o_arh_footer a.o_arh_brand,
+.o_arh_footer .o_arh_social a,
+.o_arh_footer a.o_arh_footer_phone,
+.o_arh_footer a.o_arh_footer_phone:hover { color: #fff; }
+.o_arh_ui a.o_arh_key.o_arh_key_blue { color: #fff; }
+.o_arh_ui a.o_arh_key.o_arh_key_yellow,
+.o_arh_ui a.o_arh_key.o_arh_key_light { color: var(--ink); }
+
+/* The closing call to action is redundant on contact, thank-you, cart and checkout. */
+#wrapwrap:has(.o_arh_nocta) .s_arh_cta,
+#wrapwrap:has(.o_website_sale_checkout) .s_arh_cta,
+#wrapwrap:has(#cart_products) .s_arh_cta { display: none; }
+
+/* Room for the fixed mobile bar. */
+@media (max-width: 760px) {
+    #wrapwrap:has(.o_arh_mbar) { padding-bottom: 82px; }
+}
+
+/* Website builder: show every panel, pane and message so each can be edited. */
+.editor_enable .o_arh_swap { display: block; }
+.editor_enable .o_arh_swap > [data-on] { margin-bottom: 16px; visibility: visible; opacity: 1; translate: none; }
+.editor_enable .o_arh_demo_office .o_arh_window { overflow: visible; }
+.editor_enable .o_arh_demo_office .o_arh_window > div { display: block !important; }
+.editor_enable .o_arh_demo_python [data-extra="true"] { display: block; }
+.editor_enable .o_arh_cv li[hidden] { display: grid !important; }
+.editor_enable .o_arh_cv_courses a[hidden] { display: inline !important; }
+.editor_enable .o_arh_cv p.o_arh_cv_empty[hidden],
+.editor_enable .o_arh_ui p.o_arh_filter_empty[hidden],
+.editor_enable .o_arh_ui p.o_arh_faq_empty[hidden] { display: block !important; }
+.editor_enable .o_arh_ui .o_arh_lead_form .o_arh_done { display: flex; }
+
+@media (prefers-reduced-motion: reduce) {
+    .o_arh_ui .o_arh_pill span { transition: none; }
+    .o_arh_ui .o_arh_pill:active span { transform: none; }
+}
+/*!rtl:end:ignore*/

@@ -5,12 +5,12 @@
 // Written with logical/neutral properties so Odoo's automatic RTL mirroring
 // can run on this file.
 
-$arh-red: #E8352B;
-$arh-blue: #2D6CC0;
+$arh-red: #E5372F;
+$arh-blue: #2F6DB5;
 $arh-blue-dark: #1C4C8E;
-$arh-yellow: #FFC81F;
+$arh-yellow: #FBBF24;
 $arh-yellow-dark: #B88A00;
-$arh-ink: #141B2B;
+$arh-ink: #111827;
 $arh-muted: #5A6378;
 $arh-paper: #F4F6FB;
 $arh-line: #E1E5EF;
@@ -80,56 +80,6 @@ $arh-line: #E1E5EF;
     .badge.text-bg-primary,
     .badge.bg-primary {
         background-color: $arh-blue !important;
-    }
-}
-
-// ----------------------------------------------------------------- header
-#wrapwrap > header {
-    background: #fff;
-    border-bottom: 3px solid $arh-ink;
-    box-shadow: 0 4px 0 $arh-yellow;
-    .navbar {
-        background: #fff !important;
-    }
-    .nav-link,
-    .navbar-nav .nav-link {
-        color: $arh-ink !important;
-        font-weight: 700;
-        border-radius: 10px;
-        transition: background-color .15s, color .15s;
-        &:hover,
-        &:focus-visible {
-            color: $arh-blue !important;
-            background: $arh-paper;
-        }
-        &.active {
-            color: $arh-blue !important;
-            box-shadow: inset 0 -3px 0 $arh-yellow;
-        }
-    }
-    .dropdown-menu {
-        border: 2px solid $arh-ink;
-        border-radius: 14px;
-        box-shadow: 0 5px 0 $arh-ink;
-    }
-    .o_arh_hdr_btn {
-        padding: 9px 18px;
-        font-size: 15px;
-        white-space: nowrap;
-    }
-    .o_arh_hdr_btn + .o_arh_hdr_btn {
-        margin-inline-start: 8px;
-    }
-    // The cart counter
-    .my_cart_quantity,
-    .o_wsale_my_cart .badge {
-        background-color: $arh-red !important;
-        color: #fff;
-    }
-}
-@media (max-width: 575.98px) {
-    #wrapwrap > header .o_arh_hdr_btn-shop {
-        display: none;
     }
 }
 
