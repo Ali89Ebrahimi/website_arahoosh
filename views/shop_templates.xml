@@ -9,7 +9,7 @@
 <article class="o_arh_flip" t-att-data-category="course._arh_category()" t-att-data-search="course._arh_search_text()" data-flipped="false" data-reveal="true">
 <div class="o_arh_flip_inner">
 <div t-attf-class="o_arh_face o_arh_face_front o_arh_tone_#{tone}">
-<div class="o_arh_face_art"><t t-call="website_arahoosh.arh_course_art" art_slug="course._arh_art_key()" art_badge="course._arh_badge()"/></div>
+<div class="o_arh_face_art"><img t-if="course.image_128" class="o_arh_face_photo" loading="lazy" t-att-src="website.image_url(course, 'image_512')" t-att-alt="course.name"/><t t-else="" t-call="website_arahoosh.arh_course_art" art_slug="course._arh_art_key()" art_badge="course._arh_badge()"/></div>
 <h3><a t-att-href="course.website_url" t-out="course.name"/> <span t-if="course.arh_course_is_new" class="o_arh_new">جدید</span></h3>
 <p t-out="course.description_sale or course.arh_course_subtitle"/>
 <button type="button" class="o_arh_turn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>چه چیزی یاد می‌گیرم؟<span class="o_arh_sr"> برگرداندن کارت <t t-out="course.name"/></span></button>
@@ -72,7 +72,7 @@
             <attribute name="t-attf-class">#{'o_arh_course_page' if product.arh_is_course else ''}</attribute>
         </xpath>
         <xpath expr="//t[@t-call='website_sale.shop_product_images']" position="before">
-            <div t-if="product.arh_is_course and product._arh_art_key()" class="o_arh_product_art o_arh_ui">
+            <div t-if="product.arh_is_course and product._arh_art_key() and not product.image_128" class="o_arh_product_art o_arh_ui">
                 <t t-call="website_arahoosh.arh_course_art" art_slug="product._arh_art_key()" art_badge="product._arh_badge()"/>
             </div>
         </xpath>

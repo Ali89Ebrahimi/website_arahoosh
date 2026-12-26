@@ -1,6 +1,6 @@
 {
     'name': 'Arahoosh Academy Website',
-    'version': '2.5.1',
+    'version': '2.5.2',
     'category': 'Website/Website',
     'summary': 'Arahoosh pages, courses sold through eCommerce with online payment, CRM lead capture',
     'description': """

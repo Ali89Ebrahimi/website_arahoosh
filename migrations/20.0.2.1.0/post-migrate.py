@@ -21,10 +21,18 @@ def migrate(cr, version):
     """)
     # Home page copies keep their edits; only the course cards are replaced.
     card = re.compile(r'<article[^>]*class="o_arh_flip".*?</article>', re.S)
-    cr.execute("SELECT id, arch_db FROM ir_ui_view WHERE key = 'website_arahoosh.homepage' AND website_id IS NOT NULL")
+    cr.execute("SELECT id, arch_db FROM ir_ui_view WHERE key IN ('website_arahoosh.homepage', 'website.homepage') AND website_id IS NOT NULL")
     for view_id, arch in cr.fetchall():
         new = {lang: card.sub('<t t-call="website_arahoosh.arh_course_card" course="course"/>', text)
                for lang, text in arch.items()}
         cr.execute("UPDATE ir_ui_view SET arch_db = %s WHERE id = %s", [Json(new), view_id])
+    # Odoo 20 renamed blog.post.post_date: fix any homepage view still using it.
+    cr.execute("""
+        UPDATE ir_ui_view
+           SET arch_db = replace(arch_db::text, 'post.post_date',
+                                 '(post.published_date or post.create_date)')::jsonb
+         WHERE key IN ('website_arahoosh.homepage', 'website.homepage')
+           AND arch_db::text LIKE '%post.post_date%'
+    """)
     env['ir.ui.view'].invalidate_model()
     env.transaction.invalidate_ormcache('templates')

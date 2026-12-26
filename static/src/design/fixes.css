@@ -106,4 +106,7 @@
 .o_arh_header a.o_arh_signup { font-size: 15px; }
 .o_arh_header.o_arh_compact .o_arh_nav { display: none !important; }
 .o_arh_header.o_arh_compact .o_arh_header_menu { display: inline-grid !important; }
+
+/* an uploaded product image replaces the drawn artwork */
+.o_arh_face_art img.o_arh_face_photo { display: block; width: 100%; height: 150px; object-fit: contain; }
 /*!rtl:end:ignore*/

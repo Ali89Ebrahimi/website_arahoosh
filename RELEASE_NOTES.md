@@ -51,3 +51,6 @@ Check the output for `ERROR` or `Traceback` before reopening the site.
 
 ## Rollback
 Restore the database dump, the filestore **and** the old module folder together. Restoring only the code is not enough.
+
+## 2.5.2
+- An uploaded product image now replaces the drawn artwork on cards and course pages.
